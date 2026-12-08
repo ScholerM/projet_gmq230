@@ -11,7 +11,7 @@
 #          --SourceDataset_CSV2_12 "C:\Users\mesch\OneDrive\Desktop\projet_gmq230\data\stfrancois_elev\stfrancois_elev\stations_hydrometriques.csv"
 #          --FME_LAUNCH_VIEWER_APP "YES"
 #    
-#!   A0_PREVIEW_IMAGE="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADFCAIAAAD16TNrAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAJiElEQVR4nO3c3W9Uxx2H8e/M7Dlnd21jMCY40BIaQloumkh9UVRVbdTbSr3qX1ip6mXv2qZV36RWqtoEpSRBSVMFEUjABPyCvW/nbaYXa8DmpTESYH6b53N1fMxZZi94NDs7jDtz5owAwAJ/0AMAgP0iWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMzoHPQAADxJ504NOiHtvrM9Cpdv9A9qPE8WwQJmyvdf3ZzvNrvvXFqdI1gAnke/++dKcC74lHVUpTAum7px018t9OqFfrv7D69v55PK0roQwQJmh3M6lWW9+Z4kF/yNkdYGlfdemkg6e2L43bNbzind+cj41vnlqzfvn3wdWyxfPTmaXr9/eX5rlD27N/BlCBYwW7KijV6SoobjuiwrSd1uURTF5e0T7/wtBcW2jX5yS0oPfYEQUr9oO6Ft2hCes+kXwQJmSttU3e5OZoLbSVKWZZNJGcuUdQ9LWlzKhqsbdX334+Gecm2Mjrz10UteMcqH8U0pPrPBfymCBcyOlPTJyHWGE0k+eBfyopD3vq7rsixfXll3/oaktfUs7y6X+dz0KT+8vrtZWZ7nnXlJvfl8cPXWI+ZhB4NgATNlPGmDd5JcE5s0btokqdPpSPrJ62tFFiX96z+HL15b9HNLklaOLY6ubmdp7Wdv3Ji+wm/eaQfrtyUN1g/qTTwSwQJmSpM0jdTdSVOWZW2758vBqvHj4ciNLkr64pYLIdSh+6cPToagttWoKqT6WY97f9yZM2cOegwAnqJut5hMSknO7axGOefj3oWpXn+uOXK2rpujywvDSxcmk9GzH+d+MMMCZsrKXLYQWkmhyLZitj6s63pnH2lK/s7F/U+NR0MfL7uUhlVels9prcQMC5gxzt27fjBM1jHDAmZKFtq57kM2IrTRbY3M/3s3/wYA7PbKifGbr69JSnfOYnEpOcXVzeLXf39RkrszB0spSVo5Ur7xrY3pnd+fPzapwgEMet8IFjBT1jbzf398RHLOpZRcXuTDcSNpMHZFkTvn0guvVVXtvPTFR6mZDEv/6Y0F+aTodrbIP8cIFjBTvtjKNwbF3YUs533ZxrSzmlVJrhvr4OLSsfnhoChHTQqHLgy+nlJaXl5IOi81j3zp5wCL7sBXzd2a7azJO7czsSqK7EfnPsuzJOnDK3OXVudeXhmeOzXc/fC7nxy6ttZ9ZmO9DzMs4Kvm/u8OU9pZpG+a9uZ2Lw8xJjcsM0nDMvts45BLSYod30iaVD6EtHyomj4SW93cKp7Z0AkWMGt272zQ42xucM5/XP5gVKb+YiF91umsDd3KhdvLkg4vFZPLF8uyTCnN95qf//D69JGtYfbLv5ycXndC6mZ7ttS/dHw0HcvqRnHrSXSNYAEzpQjuRF9hV7OubKdqf82q6yrdXgs+NBuhq3YS2+HWZpjPJKWtPMaYZVnTNGUd/vjeyelxDk1z76VfWCy/c3ZLUvBqY5L04lKZhSjpHx8unV4ZH567t0DmpT+8u/y47441LGDW7J1gPeHTFnq9XpZl7dGzg8FYUmiruP6JlIoi7xT9Uf+0JB8Ur72XUlxayr1XkhtvVUU/+E7wPqaqcqlO0q3buXvMETLDAmbN09vf7pyT0mAwyJe6eT+XdLjvt4ZX27Yty6qVzxcUUzp69Mj2Zr+qqnrum5PW9xZyV19qekcmbq47n/v168PN1SwLb54O5XgyaeLFjVRH96V/uwgWgP0rinw8nkjOxdK1rSQXOympaRpJTTlpPr8gafWanEspqb76vuRqSUq6vXbvWmrbZrNaSGFOLuZhWO/vlECCBcyUF+c7CyFNN175vLM2irdG+91a9dPv3Vjotffd3J6E3759fO+9NL5yfnp10yntWdXfud517yG/ner6lKSYHuNEU4IFzJTVYbN676dq/58P86yzeeN0GUtJg7J+e/3+I2ik3W16MEyPKemD9UZyPrVVkx5YeXs4ggXMlP9fkH7RfOP4eHr93+vzVX0vEz74zYli0ZeUutGncXygdjE+sfWxJA1Hkzs/7atWIljAV8riXPvma2vT609v9pTc9GiHlDSq80tb7UK/yjsxS02/m9qkvLOnUFXM6wM9i5RgATPrwf0NozK8f2XRS1FqWv/qycGPv70uqW78L/78yqSsfnTu1tmvDSRdvdkra//KiXv/L8c596u/nhruezb0NLAPC5hZpxay3O2suPcWFz5aHWV5rzx0Jsa2182rzy90OqHqzAefUhtDM67ruujNlT4PUmzGmVflesEpxcZNNnq97vZgn1tQnxZmWMDMujrY9fltaytJdTPO+iPF2PVBeS7fcd2lKB1d7I9uXGqaRqHrskWf+34qq7JU8UIrHV/ubV/+YDieHPgJpsywADyKc95L8t6lGOOD3xo+c8ywADxKSrGV1B58qXY87wcMAsBdBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZBAuAGQQLgBkEC4AZ/wP48ANNy5H7DgAAAABJRU5ErkJggg=="
+#!   A0_PREVIEW_IMAGE="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADFCAIAAAD16TNrAAAACXBIWXMAAA7EAAAOxAGVKw4bAAALHklEQVR4nO3d3W9cx32H8e/MnJfdJSmKlGRJVioroeXGF3aAtkFQFKnR2wK96v9XoEDRy94UbZOgb0ALFKktpPIL4iS1qpi2RFni+76dt5leLEVRby5dSKR+6+dzdXTIJc9e6MGcObNDt7a2JgCwwJ/2BQDAcREsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZhAsAGYQLABmECwAZmSnfQEAXqS3rw6zkI6e2R+H2/cGp3U9LxbBAubKD9/aWey1R8/c2lggWABeRf/w80vBueBTnqlOYVK1TetmX1rqN0uD7ug3b+0X09rSvBDBAuaHc7qa5/3FviQX/L2xNoe1916aSrr++uj3r+85p/TwlvEnN86v339y8HVhuXrrynh2/NHtxbrzZZYkpZj2JvmJvZdnIljAfMnLLnpJihpNmqqqJfV6ZVmWt/df/+DfUlDsuuinD6T0zB8QQhqUXRa6tgvB64dru++8sSdpd5T/7c8vXl6tJMmlX60vnth7OkSwgLnStXWvd3CXF9xBkvI8n06rWKW8d1bS8mo+2thumsPbw8fKtT1e+cmnb3jFKB8m9/9nI+6Nes7HuvHBq1c472N8duteOoIFzI+U9NnYZaOpJB+8C0VZynvfNE1VVd+7tOX8PUmbW3nRO18VC7NX+dHdo83Ki6LIFiUtnR0M17e3urUv9pclrSxnlV+/uX9Z0rkLiyHc8C4t90LTNF1Mw+Yk3iDBAubKZNoF7yS5NrZp0nZJUpZlkv7kB5tlHiX956/OfnJn2S+sSrp0YXm8vp+nzT/70b3ZT/i7D7rh1q6knS1Jare+dO6OpJ0HLrng07ak3S+3u6713r+zGqQwbbsP7tbNyx92ESxgrrRJs0gdDpryPO+6xx4O1q2fjMZu/Imkrx64EEITev/08ZUQ1HUa16V0dLyU0uEsferi/h1J8eAXJOecJB/CS31ThwgWMOdC8E3TSPqLn31ndsY5L2mWoZRSjDHLFzbC9aZpz51f6nZuPh6s50pJTiklxbbT0aePL41bW1t72b8DwIm5tJAvhU5SKPO9mG+NmqZpnxhhPZPvnU0plf2i2r1//PK4gzVeJxAriWABc+awIDqpiJwkbgmBuZKHbqEXnz7fRbc3Nv//3fwbAHDUm69P3vvBpqT0cC8Wl5JT3Ngp/+bfL0tyD8dgszmsSyvVj76/PTvz0xsXpvUJTZ///xAsYK5s7hT/9esVyTmXUnJFWYwmraThxJVl4ZxLr71b143z0lefpnY6qvxv7y3JJ0V3sET+FUawgLny1V6xPSwPJ7Kc91UXH65LqCXXi01wcfXC4mhYVuM2hTM3h7+TUjp/finphtQ+90e/Aph0B75tDmt2MCc/W+UgqSzzH7/9RZEnSb/8fOHWxsL3Lo3evjo6+uJffHbmzmbvxK71CYywgG+bJ58dpnQwSd+23f39fhFiTG5U5ZJGVf7F9hmXkhQz30qa1j6EdP5MPXtJ7HR/rzyxSydYAA44539d/eG4SoPlUvoiyzZH7tLN3fOSzq6W09ufVFWVUlrst3/+R3dnL9kb5X/1L1dmx1lIvfyxBV9vXBzPhnMb2+WDF9E1ggXgQNPUaXcz+NBuh566aexGezthMZeU9ooYY57nbdtWTfjHD6/MtnNo20fjtdeWq9+7vicpeHUxSbq8WuUhSvqPX65euzQ5u/BogsxLP/vF+W96hcxhAfgG+v1+nufduevD4URS6Oq49ZmUyrLIysF4cE2SD4p3Pkwprq4W3ivJTfbqchB8FryPqa5dapL0YLeYjb+Ov76VERaA43LOSWk4HBarvWJQSDo78Huj9a7rqqru5IslxZTOnVvZ3xnUdd0s/O608/2lwjW32v7K1C30Fgu/dXe0s5Hn4b1roZpMp238ZDs10f2fv10EC8DxlWUxmUwl52Lluk6Si1lKattWUltN2y9vStq4I+dSSmrWP5JcI0lJu5uPjqWua3fqpRQW5GIRRs0zFuc/A8ECcOBP/+DeUv/Jj0nvT8Pfv3/x8XNp8vmN2dF9p/TYRxYPjo+ce8ZXZ3o+JSmm47VKEsECMFPk2c69a1WsJA2r5v0tH58qyZE2PR2mbyjp461Wcj51dZuOrA77OgQL+BYZlO13L05mx7+5u1g3jzLhg9+ZKpYDSakXfZrEp2bDX+Be7kkajacP/3WsWolgAd8qywvde+9uzo5/e7+v5GZbO6SkcVPc2uuWBnWRxTy1g17qkorssULVsWhOZO/25yFYwNx6YtySpHEVPvp82UtRajv/1pXhH7+zJalp/V/+85vTqv7x2w+uf2coaf1+v2r8m68/+lyOc+6v//Xq6NijoZeBdVjA3Lq6lBfuYK1mf3np041xXvSrM2sxdv1eUX95M8tCnS0Gn1IXQztpmqbsL1S+CFJsJ7lX7frBKcXWTbf7/d7+sD7dPQEZYQFza/3o397a20tS007ywVgx9nxQUchnrrcapXPLg/G9W23bKvRcvuwLP0hVXVUqX+uki+f7+7c/Hk2mp76DKSMsAM/jnPeSvHcpxvj0U8MTxwgLwPOkFDtJ3emX6sCrvsEgABxihAXMm6cfDs4NggXMFSddXc7zhzsdZ71ip852Ju10Wp3uhb0QBAuYK0n6fPfIw8HdKqny3ocQui7JBUnOpRRf6b3bn4dgAfPm6XvAGGO/3x+sXNxsFyWpq7X5m4ff6GZ/+CulJKXD/d0P903Og599hLCLp/+HWQkWMP9CCE3T7GzvamlR0srq0mhYVtW0KIps5dpEvSz3ae9eqHe61e93XVcUobnzYfA+y9y7FxfUNV2M//3VcKc55cd0BAuYK0u9cLl8tK1Cdmbx1v0qpVTXtc86pShpOq5nA6i6rtvN25KPwefeT6u6TLVSLDKfQt40VdumnXFRZi5G70NQc8pjLBaOAnPF6cnHhI/fyDk93Dg0HeMOzzm9c3Ghl7kuplsPhtv1aX6QUIywgDmT9PULGZKk46TqUC+kvk/NwUZ9BAvAqyolvX9n7DSblT/9deYEC8DXSUnplVl8evrJBIBjIlgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzCBYAMwgWADMIFgAzPhf9yzqF0gotNgAAAAASUVORK5CYII="
 #!   AI_CONTEXT_ENABLED="Yes"
 #!   ARCGIS_COMPATIBILITY="ARCGIS_AUTO"
 #!   ATTR_TYPE_ENCODING="SDF"
@@ -21,8 +21,8 @@
 #!   DESCRIPTION=""
 #!   DESTINATION="NONE"
 #!   DESTINATION_ROUTING_FILE=""
-#!   DOC_EXTENTS="7398.41 3668.1"
-#!   DOC_TOP_LEFT="428.057 -4786.68"
+#!   DOC_EXTENTS="7398.41 4994.94"
+#!   DOC_TOP_LEFT="428.057 -6113.52"
 #!   ENABLE_DATA_CACHING="Yes"
 #!   ENABLE_FEATURE_COUNTING="Yes"
 #!   ENABLE_PERFORMANCE_PROFILING="No"
@@ -31,8 +31,8 @@
 #!   EXPLICIT_BOOKMARK_ORDER="false"
 #!   FME_BUILD_NUM="26589"
 #!   FME_BULK_MODE_THRESHOLD="2000"
-#!   FME_DOCUMENT_GUID="0491da0c-095e-48c5-86d6-53d0804a0492"
-#!   FME_DOCUMENT_PRIORGUID="28664d26-83ad-4961-84c3-f5e544113d93,a2b0935a-a323-4f6f-bc2a-30afa34a7e1c,743546b8-914f-44b1-8f63-d4d193ce2989,e6605380-d7b1-412c-b13a-422c79cdce2b,dba5fa97-c841-49a8-bfc5-ead4f058eb54,03fd5f5f-dd4c-4c6e-b96c-515737d20260,8663899f-56fb-411d-b38b-0f1b93b8aaa1"
+#!   FME_DOCUMENT_GUID="1d399e7a-c5bb-4aa1-a4e0-59fb17da6138"
+#!   FME_DOCUMENT_PRIORGUID="28664d26-83ad-4961-84c3-f5e544113d93,a2b0935a-a323-4f6f-bc2a-30afa34a7e1c,743546b8-914f-44b1-8f63-d4d193ce2989,e6605380-d7b1-412c-b13a-422c79cdce2b,dba5fa97-c841-49a8-bfc5-ead4f058eb54,03fd5f5f-dd4c-4c6e-b96c-515737d20260,8663899f-56fb-411d-b38b-0f1b93b8aaa1,0491da0c-095e-48c5-86d6-53d0804a0492"
 #!   FME_GEOMETRY_HANDLING="Enhanced"
 #!   FME_IMPLICIT_CSMAP_REPROJECTION_MODE="Auto"
 #!   FME_NAMES_ENCODING="UTF-8"
@@ -43,7 +43,7 @@
 #!   IGNORE_READER_FAILURE="No"
 #!   INCOMPLETE_CACHE_HANDLING="Stale"
 #!   LAST_SAVE_BUILD="FME(R) 2026.3.0.0 (20260901 - Build 26589 - WIN64)"
-#!   LAST_SAVE_DATE="2026-12-07T20:08:51"
+#!   LAST_SAVE_DATE="2026-12-07T20:35:07"
 #!   LOG_FILE=""
 #!   LOG_MAX_RECORDED_FEATURES="200"
 #!   MARKDOWN_DESCRIPTION=""
@@ -65,7 +65,7 @@
 #!   TITLE=""
 #!   USAGE=""
 #!   USE_MARKDOWN=""
-#!   VIEW_POSITION="-885.426 -842.811"
+#!   VIEW_POSITION="1183.72 -2268.02"
 #!   WARN_INVALID_XFORM_PARAM="Yes"
 #!   WORKSPACE_VERSION="1"
 #!   ZOOM_SCALE="66"
@@ -536,6 +536,120 @@
 #!   FORMAT="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY"
 #!   DATASET="&lt;Unused&gt;"
 #!   KEYWORD="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2"
+#!   MULTI_GEOM_ALLOWED="true"
+#!   ATTR_MAX_LENGTH="128"
+#!   ATTR_CASE="ANY"
+#!   FEATURE_TYPE_CASE="ANY"
+#!   FEATURE_TYPE_LENGTH="1024"
+#!   FEATURE_TYPE_INVALID_CHARS="!#$%&amp;()*+,-./:;&lt;=&gt;?@[\\]^ `{|}~&quot;\&apos;"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="true"
+#!   DEFLINE_TEMPLATE="gbq_type {FME_GEN_GEOMETRY} gbq_dest_dataset riviere_st_francois gbq_dest_method WRITE_TRUNCATE gbq_spatial_col geom gbq_spatial_type GEOGRAPHY gbq_errors_allowed 0 gbq_table_split_threshold 0"
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS="fme_basename STRING fme_color STRING fme_dataset STRING fme_feature_type STRING fme_fill_color STRING fme_geometry STRING fme_primary_axis FLOAT64 fme_rotation FLOAT64 fme_secondary_axis FLOAT64 fme_start_angle FLOAT64 fme_sweep_angle FLOAT64 fme_text_size FLOAT64 fme_text_string STRING fme_type STRING"
+#!   DEFLINE_PARMS="&quot;GUI OPTIONAL NAMEDGROUP TABLE DEST%SPATIAL Table&quot; &quot;&quot; &quot;GUI OPTIONAL NAMEDGROUP DEST gbq_dest_method%gbq_dest_dataset%gbq_errors_allowed%gbq_table_split_threshold Write Options&quot; &quot;&quot; &quot;GUI ACTIVECHOICE_LOOKUP gbq_dest_method Overwrite,WRITE_TRUNCATE%Append,WRITE_APPEND%Write&lt;space&gt;if&lt;space&gt;Empty,WRITE_EMPTY Table Handling&quot; WRITE_TRUNCATE &quot;GUI STRING gbq_dest_dataset Dataset:&quot; riviere_st_francois &quot;GUI INTEGER gbq_errors_allowed Number of errors allowed:&quot; 0 &quot;GUI INTEGER gbq_table_split_threshold Table Splitting:&quot; 0 &quot;GUI OPTIONAL NAMEDGROUP SPATIAL gbq_spatial_type%gbq_spatial_col Spatial&quot; &quot;&quot; &quot;GUI ACTIVECHOICE_LOOKUP gbq_spatial_type Geography,GEOGRAPHY%None,NONE,gbq_spatial_col Spatial Type&quot; GEOGRAPHY &quot;GUI STRING gbq_spatial_col Spatial Column Name:&quot; geom "
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS="!#$%&amp;()*+,-./:;&lt;=&gt;?@[\\]^ `{|}~&quot;\&apos;"
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="NONE"
+#!   FTTR_TYPE=""
+#!   GENERATE_FME_BUILD_NUM="26589"
+#!   COORDSYS="EPSG:4326"
+#! >
+#! <METAFILE_PARAMETER
+#!   NAME="ADVANCED_PARMS"
+#!   VALUE="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="ATTRIBUTE_READING"
+#!   VALUE="DEFLINE"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="FEATURE_TYPE_DEFAULT_NAME"
+#!   VALUE="Table1"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="FEATURE_TYPE_NAME"
+#!   VALUE="Table"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="NETWORK_AUTHENTICATION"
+#!   VALUE="NO"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="NETWORK_PROXY"
+#!   VALUE="NO"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="WRITER_DATASET_HINT"
+#!   VALUE="Configure the dataset in Parameters"
+#! />
+#! </DATASET>
+#! <DATASET
+#!   IS_SOURCE="false"
+#!   ROLE="WRITER"
+#!   FORMAT="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY"
+#!   DATASET="&lt;Unused&gt;"
+#!   KEYWORD="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3"
+#!   MULTI_GEOM_ALLOWED="true"
+#!   ATTR_MAX_LENGTH="128"
+#!   ATTR_CASE="ANY"
+#!   FEATURE_TYPE_CASE="ANY"
+#!   FEATURE_TYPE_LENGTH="1024"
+#!   FEATURE_TYPE_INVALID_CHARS="!#$%&amp;()*+,-./:;&lt;=&gt;?@[\\]^ `{|}~&quot;\&apos;"
+#!   ALLOWED_FEAT_TYPES=""
+#!   WRITE_DEFS="true"
+#!   DEFLINE_TEMPLATE="gbq_type {FME_GEN_GEOMETRY} gbq_dest_dataset riviere_st_francois gbq_dest_method WRITE_TRUNCATE gbq_spatial_col geom gbq_spatial_type GEOGRAPHY gbq_errors_allowed 0 gbq_table_split_threshold 0"
+#!   DEFLINE_ATTRS="true"
+#!   EXPOSABLE_ATTRS="fme_basename STRING fme_color STRING fme_dataset STRING fme_feature_type STRING fme_fill_color STRING fme_geometry STRING fme_primary_axis FLOAT64 fme_rotation FLOAT64 fme_secondary_axis FLOAT64 fme_start_angle FLOAT64 fme_sweep_angle FLOAT64 fme_text_size FLOAT64 fme_text_string STRING fme_type STRING"
+#!   DEFLINE_PARMS="&quot;GUI OPTIONAL NAMEDGROUP TABLE DEST%SPATIAL Table&quot; &quot;&quot; &quot;GUI OPTIONAL NAMEDGROUP DEST gbq_dest_method%gbq_dest_dataset%gbq_errors_allowed%gbq_table_split_threshold Write Options&quot; &quot;&quot; &quot;GUI ACTIVECHOICE_LOOKUP gbq_dest_method Overwrite,WRITE_TRUNCATE%Append,WRITE_APPEND%Write&lt;space&gt;if&lt;space&gt;Empty,WRITE_EMPTY Table Handling&quot; WRITE_TRUNCATE &quot;GUI STRING gbq_dest_dataset Dataset:&quot; riviere_st_francois &quot;GUI INTEGER gbq_errors_allowed Number of errors allowed:&quot; 0 &quot;GUI INTEGER gbq_table_split_threshold Table Splitting:&quot; 0 &quot;GUI OPTIONAL NAMEDGROUP SPATIAL gbq_spatial_type%gbq_spatial_col Spatial&quot; &quot;&quot; &quot;GUI ACTIVECHOICE_LOOKUP gbq_spatial_type Geography,GEOGRAPHY%None,NONE,gbq_spatial_col Spatial Type&quot; GEOGRAPHY &quot;GUI STRING gbq_spatial_col Spatial Column Name:&quot; geom "
+#!   ATTR_INDEX_TYPES=""
+#!   ATTR_NAME_INVALID_CHARS="!#$%&amp;()*+,-./:;&lt;=&gt;?@[\\]^ `{|}~&quot;\&apos;"
+#!   SUPPORTS_FEATURE_TYPE_FANOUT="true"
+#!   ENABLED="true"
+#!   DYNAMIC_FEATURE_TYPES_LIST_ON_MERGE="true"
+#!   DATASET_TYPE="NONE"
+#!   FTTR_TYPE=""
+#!   GENERATE_FME_BUILD_NUM="26589"
+#!   COORDSYS="EPSG:4326"
+#! >
+#! <METAFILE_PARAMETER
+#!   NAME="ADVANCED_PARMS"
+#!   VALUE="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="ATTRIBUTE_READING"
+#!   VALUE="DEFLINE"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="FEATURE_TYPE_DEFAULT_NAME"
+#!   VALUE="Table1"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="FEATURE_TYPE_NAME"
+#!   VALUE="Table"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="NETWORK_AUTHENTICATION"
+#!   VALUE="NO"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="NETWORK_PROXY"
+#!   VALUE="NO"
+#! />
+#! <METAFILE_PARAMETER
+#!   NAME="WRITER_DATASET_HINT"
+#!   VALUE="Configure the dataset in Parameters"
+#! />
+#! </DATASET>
+#! <DATASET
+#!   IS_SOURCE="false"
+#!   ROLE="WRITER"
+#!   FORMAT="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY"
+#!   DATASET="&lt;Unused&gt;"
+#!   KEYWORD="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4"
 #!   MULTI_GEOM_ALLOWED="true"
 #!   ATTR_MAX_LENGTH="128"
 #!   ATTR_CASE="ANY"
@@ -1267,8 +1381,8 @@
 #!   FEATURE_TYPE_NAME_QUALIFIER=""
 #!   IS_EDITABLE="false"
 #!   IDENTIFIER="41"
-#!   POSITION="431.52420844284188 -4093.0043648921337"
-#!   BOUNDING_RECT="431.52420844284188 -4093.0043648921337 722.0625 65"
+#!   POSITION="464.6684792794897 -6048.5163442543526"
+#!   BOUNDING_RECT="464.6684792794897 -6048.5163442543526 722.0625 65"
 #!   ORDER="500000000000000"
 #!   COLLAPSED="true"
 #!   KEYWORD="CSV2_6"
@@ -1296,8 +1410,8 @@
 #!   FEATURE_TYPE_NAME_QUALIFIER=""
 #!   IS_EDITABLE="false"
 #!   IDENTIFIER="42"
-#!   POSITION="495.09572927642148 -3540.8285628310832"
-#!   BOUNDING_RECT="495.09572927642148 -3540.8285628310832 744.90625 65"
+#!   POSITION="528.2400001130693 -5496.3405421933021"
+#!   BOUNDING_RECT="528.2400001130693 -5496.3405421933021 744.90625 65"
 #!   ORDER="500000000000000"
 #!   COLLAPSED="true"
 #!   KEYWORD="CSV2_5"
@@ -1417,6 +1531,78 @@
 #!     <FEAT_ATTRIBUTE ATTR_NAME="no" ATTR_TYPE="STRING" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
 #!     <FEAT_ATTRIBUTE ATTR_NAME="regime" ATTR_TYPE="STRING" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
 #!     <FEAT_ATTRIBUTE ATTR_NAME="location_id" ATTR_TYPE="INTEGER" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <NON_GUI_DEFLINE_PARM VALUE="fme_constant_feature_type,YES"/>
+#!     <DEFLINE_PARM PARM_NAME="DEST" PARM_VALUE=""/>
+#!     <DEFLINE_PARM PARM_NAME="SPATIAL" PARM_VALUE=""/>
+#!     <DEFLINE_PARM PARM_NAME="TABLE" PARM_VALUE=""/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_dest_dataset" PARM_VALUE="riviere_st_francois"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_dest_method" PARM_VALUE="WRITE_TRUNCATE"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_errors_allowed" PARM_VALUE="0"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_spatial_col" PARM_VALUE="geom"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_spatial_type" PARM_VALUE="GEOGRAPHY"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_table_split_threshold" PARM_VALUE="0"/>
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="fait_hydro"
+#!   FEATURE_TYPE_NAME=""
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="false"
+#!   IDENTIFIER="79"
+#!   POSITION="5207.1837191099185 -1912.3379688342329"
+#!   BOUNDING_RECT="5207.1837191099185 -1912.3379688342329 -1 -1"
+#!   ORDER="500000000000000"
+#!   COLLAPSED="false"
+#!   KEYWORD="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3"
+#!   PARMS_EDITED="false"
+#!   ENABLED="true"
+#!   FEAT_GEOMTYPE=""
+#!   SCHEMA_ATTRIBUTE_SOURCE="0"
+#! >
+#!     <FEAT_GEOMETRY NAME="" TYPE="" SPATIAL_TYPE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="station_id" ATTR_TYPE="STRING" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="remarque_niveau" ATTR_TYPE="STRING" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="remarque_debit" ATTR_TYPE="STRING" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="Date" ATTR_TYPE="STRING" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="Débit__m³_s_" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="Niveau__m_" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <NON_GUI_DEFLINE_PARM VALUE="fme_constant_feature_type,YES"/>
+#!     <DEFLINE_PARM PARM_NAME="DEST" PARM_VALUE=""/>
+#!     <DEFLINE_PARM PARM_NAME="SPATIAL" PARM_VALUE=""/>
+#!     <DEFLINE_PARM PARM_NAME="TABLE" PARM_VALUE=""/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_dest_dataset" PARM_VALUE="riviere_st_francois"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_dest_method" PARM_VALUE="WRITE_TRUNCATE"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_errors_allowed" PARM_VALUE="0"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_spatial_col" PARM_VALUE="geom"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_spatial_type" PARM_VALUE="NONE"/>
+#!     <DEFLINE_PARM PARM_NAME="gbq_table_split_threshold" PARM_VALUE="0"/>
+#! </FEATURE_TYPE>
+#! <FEATURE_TYPE
+#!   IS_SOURCE="false"
+#!   NODE_NAME="fait_meteo"
+#!   FEATURE_TYPE_NAME=""
+#!   FEATURE_TYPE_NAME_QUALIFIER=""
+#!   IS_EDITABLE="false"
+#!   IDENTIFIER="88"
+#!   POSITION="3938.33776080185 -5838.1265630838116"
+#!   BOUNDING_RECT="3938.33776080185 -5838.1265630838116 -1 -1"
+#!   ORDER="500000000000000"
+#!   COLLAPSED="false"
+#!   KEYWORD="SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4"
+#!   PARMS_EDITED="false"
+#!   ENABLED="true"
+#!   FEAT_GEOMTYPE=""
+#!   SCHEMA_ATTRIBUTE_SOURCE="0"
+#! >
+#!     <FEAT_GEOMETRY NAME="" TYPE="" SPATIAL_TYPE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="location_id" ATTR_TYPE="INTEGER" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="date" ATTR_TYPE="DATE" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="precip_mm" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="pluie_mm" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="neige_cm" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="temp_max" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="neige_max" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
+#!     <FEAT_ATTRIBUTE ATTR_NAME="temp_moy" ATTR_TYPE="FLOAT" ATTR_HAS_PORT="true" ATTR_VALUE=""/>
 #!     <NON_GUI_DEFLINE_PARM VALUE="fme_constant_feature_type,YES"/>
 #!     <DEFLINE_PARM PARM_NAME="DEST" PARM_VALUE=""/>
 #!     <DEFLINE_PARM PARM_NAME="SPATIAL" PARM_VALUE=""/>
@@ -1858,6 +2044,38 @@
 #!   SIZE_POLICY="10"
 #!   ANCHORED_NODE="68"
 #! />
+#! <COMMENT
+#!   IDENTIFIER="75"
+#!   COMMENT_VALUE="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;&#10;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;&#10;p, li { white-space: pre-wrap; }&#10;hr { height: 1px; border-width: 0; }&#10;li.unchecked::marker { content: &quot;\2610&quot;; }&#10;li.checked::marker { content: &quot;\2612&quot;; }&#10;&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Segoe UI&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;&#10;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;renommer les attributs pour match la table faits hydro&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"
+#!   POSITION="3982.0473962315382 -1546.7230626851726"
+#!   TOP_LEFT="3982.0473962315382 -1546.7230626851726"
+#!   BOTTOM_RIGHT="4428.7798791813675 -1547.7230626851726"
+#!   BOUNDING_RECT="3982.0473962315382 -1546.7230626851726 446.73248294982949 1"
+#!   ORDER="500000000000045"
+#!   FOLLOW_ANCHOR="true"
+#!   INFO_NODE="false"
+#!   CUSTOM_USER_COLOR="false"
+#!   UUID="{49430018-f120-4977-aece-0e096d4d9dea}"
+#!   COLOUR="0.59999999999999998,0.47058823529411764,0,0.90196078431372551"
+#!   SIZE_POLICY="10"
+#!   ANCHORED_NODE="73"
+#! />
+#! <COMMENT
+#!   IDENTIFIER="78"
+#!   COMMENT_VALUE="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;&#10;&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;&#10;p, li { white-space: pre-wrap; }&#10;hr { height: 1px; border-width: 0; }&#10;li.unchecked::marker { content: &quot;\2610&quot;; }&#10;li.checked::marker { content: &quot;\2612&quot;; }&#10;&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Segoe UI&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;&#10;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;enlever les doublons&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;"
+#!   POSITION="4528.8130212315382 -1646.7240626951727"
+#!   TOP_LEFT="4528.8130212315382 -1646.7240626951727"
+#!   BOTTOM_RIGHT="4964.8032092584181 -1647.7240626951727"
+#!   BOUNDING_RECT="4528.8130212315382 -1646.7240626951727 435.99018802688028 1"
+#!   ORDER="500000000000047"
+#!   FOLLOW_ANCHOR="true"
+#!   INFO_NODE="false"
+#!   CUSTOM_USER_COLOR="false"
+#!   UUID="{12b3d765-3a73-4cec-8a25-6a540bbd8140}"
+#!   COLOUR="0.59999999999999998,0.47058823529411764,0,0.90196078431372551"
+#!   SIZE_POLICY="10"
+#!   ANCHORED_NODE="76"
+#! />
 #! </COMMENTS>
 #! <CONSTANTS>
 #! </CONSTANTS>
@@ -1887,7 +2105,7 @@
 #!     <XFORM_ATTR ATTR_NAME="Remarque_N" IS_USER_CREATED="false" FEAT_INDEX="0" />
 #!     <XFORM_PARM PARM_NAME="ATTRIBUTE_GRP" PARM_VALUE=""/>
 #!     <XFORM_PARM PARM_NAME="ATTRIBUTE_HANDLING" PARM_VALUE=""/>
-#!     <XFORM_PARM PARM_NAME="ATTR_TABLE" PARM_VALUE="Station Station  varchar(200) NO_OP Date Date  varchar&lt;openparen&gt;10&lt;closeparen&gt; NO_OP D&lt;u00e9&gt;bit&lt;space&gt;&lt;openparen&gt;m&lt;u00b3&gt;&lt;solidus&gt;s&lt;closeparen&gt; D&lt;u00e9&gt;bit&lt;space&gt;&lt;openparen&gt;m&lt;u00b3&gt;&lt;solidus&gt;s&lt;closeparen&gt;  real32 NO_OP Remarque_Q Remarque_Q  varchar&lt;openparen&gt;2&lt;closeparen&gt; NO_OP Niveau&lt;space&gt;&lt;openparen&gt;m&lt;closeparen&gt; Niveau&lt;space&gt;&lt;openparen&gt;m&lt;closeparen&gt;  real32 NO_OP Remarque_N Remarque_N  varchar&lt;openparen&gt;2&lt;closeparen&gt; NO_OP"/>
+#!     <XFORM_PARM PARM_NAME="ATTR_TABLE" PARM_VALUE="Station Station  varchar&lt;openparen&gt;200&lt;closeparen&gt; NO_OP Date Date  varchar&lt;openparen&gt;10&lt;closeparen&gt; NO_OP D&lt;u00e9&gt;bit&lt;space&gt;&lt;openparen&gt;m&lt;u00b3&gt;&lt;solidus&gt;s&lt;closeparen&gt; D&lt;u00e9&gt;bit&lt;space&gt;&lt;openparen&gt;m&lt;u00b3&gt;&lt;solidus&gt;s&lt;closeparen&gt;  real32 NO_OP Remarque_Q Remarque_Q  varchar&lt;openparen&gt;2&lt;closeparen&gt; NO_OP Niveau&lt;space&gt;&lt;openparen&gt;m&lt;closeparen&gt; Niveau&lt;space&gt;&lt;openparen&gt;m&lt;closeparen&gt;  real32 NO_OP Remarque_N Remarque_N  varchar&lt;openparen&gt;2&lt;closeparen&gt; NO_OP"/>
 #!     <XFORM_PARM PARM_NAME="MULTI_FEATURE_MODE" PARM_VALUE="NO"/>
 #!     <XFORM_PARM PARM_NAME="NULL_ATTR_MODE" PARM_VALUE="NO_OP"/>
 #!     <XFORM_PARM PARM_NAME="NULL_ATTR_VALUE" PARM_VALUE="&lt;Unused&gt;"/>
@@ -2557,6 +2775,207 @@
 #!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
 #!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="AttributeRenamer"/>
 #! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="73"
+#!   TYPE="AttributeRenamer"
+#!   VERSION="5"
+#!   POSITION="3982.0473962315382 -1781.7248127026728"
+#!   BOUNDING_RECT="3982.0473962315382 -1781.7248127026728 446.765625 65"
+#!   ORDER="500000000000044"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="26589"
+#! >
+#!     <OUTPUT_FEAT NAME="OUTPUT"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <XFORM_ATTR ATTR_NAME="station_id" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="remarque_niveau" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="remarque_debit" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="Date" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="Débit (m³/s)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="Niveau (m)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_PARM PARM_NAME="ATTRIBUTE_GRP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="ATTR_TABLE" PARM_VALUE="Station station_id RENAME_SET_DEFAULT  Remarque_N remarque_niveau RENAME_SET_DEFAULT  Remarque_Q remarque_debit RENAME_SET_DEFAULT "/>
+#!     <XFORM_PARM PARM_NAME="KEEP_RENAMED_ONLY" PARM_VALUE="no"/>
+#!     <XFORM_PARM PARM_NAME="MISSING_INPUT_ATTRS" PARM_VALUE="REMOVE"/>
+#!     <XFORM_PARM PARM_NAME="SHOW_ERROR_INDICATORS" PARM_VALUE="No"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="AttributeRenamer_2"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="76"
+#!   TYPE="DuplicateFilter"
+#!   VERSION="6"
+#!   POSITION="4528.8130212315382 -1781.7248127026728"
+#!   BOUNDING_RECT="4528.8130212315382 -1781.7248127026728 436 65"
+#!   ORDER="500000000000046"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="26589"
+#! >
+#!     <OUTPUT_FEAT NAME="UNIQUE"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <XFORM_ATTR ATTR_NAME="station_id" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="remarque_niveau" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="remarque_debit" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="Date" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="Débit (m³/s)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="Niveau (m)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <OUTPUT_FEAT NAME="DUPLICATE"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_ATTR ATTR_NAME="station_id" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="remarque_niveau" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="remarque_debit" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="Date" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="Débit (m³/s)" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="Niveau (m)" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_PARM PARM_NAME="ADVANCED_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="INPUT_ORDERED_CHOICE_LOOKUP" PARM_VALUE="NO"/>
+#!     <XFORM_PARM PARM_NAME="KEYATTR" PARM_VALUE="Date station_id"/>
+#!     <XFORM_PARM PARM_NAME="PARAMETERS_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="PRESERVE_FEATURE_ORDER" PARM_VALUE="PER_OUTPUT_PORT"/>
+#!     <XFORM_PARM PARM_NAME="SHOW_ERROR_INDICATORS" PARM_VALUE="No"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="DuplicateFilter"/>
+#!     <XFORM_PARM PARM_NAME="INPUT_ORDERED_CHOICE" PARM_IS_LOOKUP="true" PARM_VALUE="No"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="81"
+#!   TYPE="FeatureJoiner"
+#!   VERSION="1002"
+#!   POSITION="1657.2135418323878 -5688.5163442543526"
+#!   BOUNDING_RECT="1657.2135418323878 -5688.5163442543526 436 65"
+#!   ORDER="500000000000050"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="26589"
+#! >
+#!     <OUTPUT_FEAT NAME="JOINED"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <XFORM_ATTR ATTR_NAME="location_id" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="time" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="precipitation_sum (mm)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="rain_sum (mm)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="snowfall_sum (cm)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_max (°C)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_min (°C)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_mean (°C)" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <OUTPUT_FEAT NAME="UNJOINED_LEFT"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_ATTR ATTR_NAME="location_id" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="time" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="precipitation_sum (mm)" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="rain_sum (mm)" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="snowfall_sum (cm)" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <OUTPUT_FEAT NAME="UNJOINED_RIGHT"/>
+#!     <FEAT_COLLAPSED COLLAPSED="2"/>
+#!     <XFORM_ATTR ATTR_NAME="location_id" IS_USER_CREATED="false" FEAT_INDEX="2" />
+#!     <XFORM_ATTR ATTR_NAME="time" IS_USER_CREATED="false" FEAT_INDEX="2" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_max (°C)" IS_USER_CREATED="false" FEAT_INDEX="2" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_min (°C)" IS_USER_CREATED="false" FEAT_INDEX="2" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_mean (°C)" IS_USER_CREATED="false" FEAT_INDEX="2" />
+#!     <OUTPUT_FEAT NAME="&lt;REJECTED&gt;"/>
+#!     <FEAT_COLLAPSED COLLAPSED="3"/>
+#!     <XFORM_ATTR ATTR_NAME="location_id" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="time" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="precipitation_sum (mm)" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="rain_sum (mm)" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="snowfall_sum (cm)" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_max (°C)" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_min (°C)" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="temperature_2m_mean (°C)" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="fme_rejection_code" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_ATTR ATTR_NAME="fme_rejection_message" IS_USER_CREATED="false" FEAT_INDEX="3" />
+#!     <XFORM_PARM PARM_NAME="ATTR_CONFLICT_RES" PARM_VALUE="USE_LEFT"/>
+#!     <XFORM_PARM PARM_NAME="GEOMETRY_HANDLING" PARM_VALUE="USE_LEFT"/>
+#!     <XFORM_PARM PARM_NAME="GROUP_BY" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="GROUP_BY_MODE" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="GROUP_PROCESSING_GROUP" PARM_VALUE="NO"/>
+#!     <XFORM_PARM PARM_NAME="JOIN_KEYS" PARM_VALUE="location_id location_id AUTO time time AUTO"/>
+#!     <XFORM_PARM PARM_NAME="JOIN_MODE" PARM_VALUE="Inner"/>
+#!     <XFORM_PARM PARM_NAME="JOIN_MODE_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="JOIN_ON_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="SHOW_ERROR_INDICATORS" PARM_VALUE="No"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="FeatureJoiner"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="84"
+#!   TYPE="AttributeManager"
+#!   VERSION="5"
+#!   POSITION="2528.4343752528439 -5838.1265630838116"
+#!   BOUNDING_RECT="2528.4343752528439 -5838.1265630838116 436 65"
+#!   ORDER="500000000000051"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="26589"
+#! >
+#!     <OUTPUT_FEAT NAME="OUTPUT"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <XFORM_ATTR ATTR_NAME="location_id" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="date" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="precip_mm" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="pluie_mm" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="neige_cm" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="temp_max" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="neige_max" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="temp_moy" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_PARM PARM_NAME="ATTRIBUTE_GRP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="ATTRIBUTE_HANDLING" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="ATTR_TABLE" PARM_VALUE="location_id location_id  uint32 NO_OP time date  date RENAME_SET_VALUE precipitation_sum&lt;space&gt;&lt;openparen&gt;mm&lt;closeparen&gt; precip_mm  real32 RENAME_SET_VALUE rain_sum&lt;space&gt;&lt;openparen&gt;mm&lt;closeparen&gt; pluie_mm  real32 RENAME_SET_VALUE snowfall_sum&lt;space&gt;&lt;openparen&gt;cm&lt;closeparen&gt; neige_cm  real32 RENAME_SET_VALUE temperature_2m_max&lt;space&gt;&lt;openparen&gt;&lt;u00b0&gt;C&lt;closeparen&gt; temp_max  real32 RENAME_SET_VALUE temperature_2m_min&lt;space&gt;&lt;openparen&gt;&lt;u00b0&gt;C&lt;closeparen&gt; neige_max  real32 RENAME_SET_VALUE temperature_2m_mean&lt;space&gt;&lt;openparen&gt;&lt;u00b0&gt;C&lt;closeparen&gt; temp_moy  real32 RENAME_SET_VALUE"/>
+#!     <XFORM_PARM PARM_NAME="MULTI_FEATURE_MODE" PARM_VALUE="NO"/>
+#!     <XFORM_PARM PARM_NAME="NULL_ATTR_MODE" PARM_VALUE="NO_OP"/>
+#!     <XFORM_PARM PARM_NAME="NULL_ATTR_VALUE" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="NUM_PRIOR_FEATURES" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="NUM_SUBSEQUENT_FEATURES" PARM_VALUE="&lt;Unused&gt;"/>
+#!     <XFORM_PARM PARM_NAME="SHOW_ERROR_INDICATORS" PARM_VALUE="No"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="USER_EXPOSED_ATTRIBUTES" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="USER_MODIFIED_ATTRIBUTE_TYPES" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="AttributeManager_6"/>
+#!     <XFORM_PARM PARM_NAME="NULL_ATTR_MODE_DISPLAY" PARM_IS_LOOKUP="true" PARM_VALUE="No Substitution"/>
+#! </TRANSFORMER>
+#! <TRANSFORMER
+#!   IDENTIFIER="86"
+#!   TYPE="DuplicateFilter"
+#!   VERSION="6"
+#!   POSITION="3119.7575315099743 -5838.1265630838116"
+#!   BOUNDING_RECT="3119.7575315099743 -5838.1265630838116 436 65"
+#!   ORDER="500000000000052"
+#!   PARMS_EDITED="true"
+#!   ENABLED="true"
+#!   LAST_PARM_EDIT="26589"
+#! >
+#!     <OUTPUT_FEAT NAME="UNIQUE"/>
+#!     <FEAT_COLLAPSED COLLAPSED="0"/>
+#!     <XFORM_ATTR ATTR_NAME="location_id" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="date" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="precip_mm" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="pluie_mm" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="neige_cm" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="temp_max" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="neige_max" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <XFORM_ATTR ATTR_NAME="temp_moy" IS_USER_CREATED="false" FEAT_INDEX="0" />
+#!     <OUTPUT_FEAT NAME="DUPLICATE"/>
+#!     <FEAT_COLLAPSED COLLAPSED="1"/>
+#!     <XFORM_ATTR ATTR_NAME="location_id" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="date" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="precip_mm" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="pluie_mm" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="neige_cm" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="temp_max" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="neige_max" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_ATTR ATTR_NAME="temp_moy" IS_USER_CREATED="false" FEAT_INDEX="1" />
+#!     <XFORM_PARM PARM_NAME="ADVANCED_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="INPUT_ORDERED_CHOICE_LOOKUP" PARM_VALUE="NO"/>
+#!     <XFORM_PARM PARM_NAME="KEYATTR" PARM_VALUE="date location_id"/>
+#!     <XFORM_PARM PARM_NAME="PARAMETERS_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="PRESERVE_FEATURE_ORDER" PARM_VALUE="PER_OUTPUT_PORT"/>
+#!     <XFORM_PARM PARM_NAME="SHOW_ERROR_INDICATORS" PARM_VALUE="No"/>
+#!     <XFORM_PARM PARM_NAME="TRANSFORMER_GROUP" PARM_VALUE=""/>
+#!     <XFORM_PARM PARM_NAME="XFORMER_NAME" PARM_VALUE="DuplicateFilter_2"/>
+#!     <XFORM_PARM PARM_NAME="INPUT_ORDERED_CHOICE" PARM_IS_LOOKUP="true" PARM_VALUE="No"/>
+#! </TRANSFORMER>
 #! </TRANSFORMERS>
 #! <FEAT_LINKS>
 #! <FEAT_LINK
@@ -2635,6 +3054,36 @@
 #!   EXTRA_POINTS=""
 #! />
 #! <FEAT_LINK
+#!   IDENTIFIER="83"
+#!   SOURCE_NODE="41"
+#!   TARGET_NODE="81"
+#!   SOURCE_PORT_DESC="-1"
+#!   TARGET_PORT_DESC="fi 1 RIGHT"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="82"
+#!   SOURCE_NODE="42"
+#!   TARGET_NODE="81"
+#!   SOURCE_PORT_DESC="-1"
+#!   TARGET_PORT_DESC="fi 0 LEFT"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
 #!   IDENTIFIER="19"
 #!   SOURCE_NODE="6"
 #!   TARGET_NODE="18"
@@ -2653,6 +3102,21 @@
 #!   IDENTIFIER="31"
 #!   SOURCE_NODE="18"
 #!   TARGET_NODE="28"
+#!   SOURCE_PORT_DESC="fo 0 OUTPUT"
+#!   TARGET_PORT_DESC="fi 0 "
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="74"
+#!   SOURCE_NODE="21"
+#!   TARGET_NODE="73"
 #!   SOURCE_PORT_DESC="fo 0 OUTPUT"
 #!   TARGET_PORT_DESC="fi 0 "
 #!   ENABLED="true"
@@ -2874,10 +3338,99 @@
 #!   LINK_STYLE_NAME="&lt;Default&gt;"
 #!   EXTRA_POINTS=""
 #! />
+#! <FEAT_LINK
+#!   IDENTIFIER="77"
+#!   SOURCE_NODE="73"
+#!   TARGET_NODE="76"
+#!   SOURCE_PORT_DESC="fo 0 OUTPUT"
+#!   TARGET_PORT_DESC="fi 0 "
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="80"
+#!   SOURCE_NODE="76"
+#!   TARGET_NODE="79"
+#!   SOURCE_PORT_DESC="fo 0 UNIQUE"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="85"
+#!   SOURCE_NODE="81"
+#!   TARGET_NODE="84"
+#!   SOURCE_PORT_DESC="fo 0 JOINED"
+#!   TARGET_PORT_DESC="fi 0 "
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="87"
+#!   SOURCE_NODE="84"
+#!   TARGET_NODE="86"
+#!   SOURCE_PORT_DESC="fo 0 OUTPUT"
+#!   TARGET_PORT_DESC="fi 0 "
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
+#! <FEAT_LINK
+#!   IDENTIFIER="89"
+#!   SOURCE_NODE="86"
+#!   TARGET_NODE="88"
+#!   SOURCE_PORT_DESC="fo 0 UNIQUE"
+#!   TARGET_PORT_DESC="-1"
+#!   ENABLED="true"
+#!   EXECUTION_IDX="0"
+#!   HIDDEN="false"
+#!   COLOUR="0.95686274509803926,0.95294117647058818,0.92941176470588238,1"
+#!   PEN_WIDTH="4"
+#!   PEN_STYLE="1"
+#!   LINK_STYLE_NAME="&lt;Default&gt;"
+#!   EXTRA_POINTS=""
+#! />
 #! </FEAT_LINKS>
 #! <BREAKPOINTS>
 #! </BREAKPOINTS>
 #! <ATTR_LINKS>
+#! <ATTR_LINK
+#!   IDENTIFIER="327760"
+#!   SOURCE_NODE="76"
+#!   TARGET_NODE="79"
+#!   SOURCE_PORT_DESC="ao 0 4 UNIQUE"
+#!   TARGET_PORT_DESC="4"
+#! />
+#! <ATTR_LINK
+#!   IDENTIFIER="393296"
+#!   SOURCE_NODE="76"
+#!   TARGET_NODE="79"
+#!   SOURCE_PORT_DESC="ao 0 5 UNIQUE"
+#!   TARGET_PORT_DESC="5"
+#! />
 #! </ATTR_LINKS>
 #! <SUBDOCUMENTS>
 #! </SUBDOCUMENTS>
@@ -2887,7 +3440,7 @@
 
 FME_PYTHON_VERSION 314
 ARCGIS_COMPATIBILITY ARCGIS_AUTO
-GUI IGNORE SourceDataset_CSV2_4,CSV2_IN_FIELDS_GROUP_CSV2_4,CSV2_IN_DELIMITER_CSV2_4,CSV2_IN_FIELD_NAMES_LINE_CSV2_4,CSV2_IN_DATA_START_LINE_CSV2_4,CSV2_IN_SPATIAL_GROUP_CSV2_4,CSV2_IN_COORDINATE_SYSTEM_CSV2_4,CSV2_IN_ADVANCED_GROUP_CSV2_4,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_4,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_4,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_4,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_4,CSV2_IN_FIELD_NAMES_GROUP_CSV2_4,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_4,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_4,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_4,CSV2_IN_FIELD_VALUES_GROUP_CSV2_4,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_4,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_4,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_4,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_4,CSV2_IN_ENCODING_GROUP_CSV2_4,CSV2_IN_ENCODING_CSV2_4,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_4,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_4,CSV2_IN_READ_SKIPPED_LINES_CSV2_4,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_4,SourceDataset_CSV2_2,CSV2_IN_FIELDS_GROUP_CSV2_2,CSV2_IN_DELIMITER_CSV2_2,CSV2_IN_FIELD_NAMES_LINE_CSV2_2,CSV2_IN_DATA_START_LINE_CSV2_2,CSV2_IN_SPATIAL_GROUP_CSV2_2,CSV2_IN_COORDINATE_SYSTEM_CSV2_2,CSV2_IN_ADVANCED_GROUP_CSV2_2,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_2,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_2,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_2,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_2,CSV2_IN_FIELD_NAMES_GROUP_CSV2_2,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_2,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_2,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_2,CSV2_IN_FIELD_VALUES_GROUP_CSV2_2,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_2,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_2,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_2,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_2,CSV2_IN_ENCODING_GROUP_CSV2_2,CSV2_IN_ENCODING_CSV2_2,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_2,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_2,CSV2_IN_READ_SKIPPED_LINES_CSV2_2,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_2,SourceDataset_CSV2_1,CSV2_IN_FIELDS_GROUP_CSV2_1,CSV2_IN_DELIMITER_CSV2_1,CSV2_IN_FIELD_NAMES_LINE_CSV2_1,CSV2_IN_DATA_START_LINE_CSV2_1,CSV2_IN_SPATIAL_GROUP_CSV2_1,CSV2_IN_COORDINATE_SYSTEM_CSV2_1,CSV2_IN_ADVANCED_GROUP_CSV2_1,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_1,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_1,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_1,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_1,CSV2_IN_FIELD_NAMES_GROUP_CSV2_1,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_1,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_1,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_1,CSV2_IN_FIELD_VALUES_GROUP_CSV2_1,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_1,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_1,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_1,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_1,CSV2_IN_ENCODING_GROUP_CSV2_1,CSV2_IN_ENCODING_CSV2_1,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_1,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_1,CSV2_IN_READ_SKIPPED_LINES_CSV2_1,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_1,SourceDataset_CSV2_3,CSV2_IN_FIELDS_GROUP_CSV2_3,CSV2_IN_DELIMITER_CSV2_3,CSV2_IN_FIELD_NAMES_LINE_CSV2_3,CSV2_IN_DATA_START_LINE_CSV2_3,CSV2_IN_SPATIAL_GROUP_CSV2_3,CSV2_IN_COORDINATE_SYSTEM_CSV2_3,CSV2_IN_ADVANCED_GROUP_CSV2_3,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_3,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_3,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_3,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_3,CSV2_IN_FIELD_NAMES_GROUP_CSV2_3,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_3,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_3,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_3,CSV2_IN_FIELD_VALUES_GROUP_CSV2_3,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_3,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_3,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_3,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_3,CSV2_IN_ENCODING_GROUP_CSV2_3,CSV2_IN_ENCODING_CSV2_3,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_3,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_3,CSV2_IN_READ_SKIPPED_LINES_CSV2_3,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_3,SourceDataset_CSV2_6,CSV2_IN_FIELDS_GROUP_CSV2_6,CSV2_IN_DELIMITER_CSV2_6,CSV2_IN_FIELD_NAMES_LINE_CSV2_6,CSV2_IN_DATA_START_LINE_CSV2_6,CSV2_IN_SPATIAL_GROUP_CSV2_6,CSV2_IN_COORDINATE_SYSTEM_CSV2_6,CSV2_IN_ADVANCED_GROUP_CSV2_6,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_6,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_6,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_6,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_6,CSV2_IN_FIELD_NAMES_GROUP_CSV2_6,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_6,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_6,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_6,CSV2_IN_FIELD_VALUES_GROUP_CSV2_6,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_6,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_6,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_6,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_6,CSV2_IN_ENCODING_GROUP_CSV2_6,CSV2_IN_ENCODING_CSV2_6,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_6,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_6,CSV2_IN_READ_SKIPPED_LINES_CSV2_6,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_6,SourceDataset_CSV2_5,CSV2_IN_FIELDS_GROUP_CSV2_5,CSV2_IN_DELIMITER_CSV2_5,CSV2_IN_FIELD_NAMES_LINE_CSV2_5,CSV2_IN_DATA_START_LINE_CSV2_5,CSV2_IN_SPATIAL_GROUP_CSV2_5,CSV2_IN_COORDINATE_SYSTEM_CSV2_5,CSV2_IN_ADVANCED_GROUP_CSV2_5,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_5,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_5,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_5,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_5,CSV2_IN_FIELD_NAMES_GROUP_CSV2_5,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_5,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_5,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_5,CSV2_IN_FIELD_VALUES_GROUP_CSV2_5,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_5,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_5,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_5,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_5,CSV2_IN_ENCODING_GROUP_CSV2_5,CSV2_IN_ENCODING_CSV2_5,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_5,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_5,CSV2_IN_READ_SKIPPED_LINES_CSV2_5,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_5,SourceDataset_CSV2_7,CSV2_IN_FIELDS_GROUP_CSV2_7,CSV2_IN_DELIMITER_CSV2_7,CSV2_IN_FIELD_NAMES_LINE_CSV2_7,CSV2_IN_DATA_START_LINE_CSV2_7,CSV2_IN_SPATIAL_GROUP_CSV2_7,CSV2_IN_COORDINATE_SYSTEM_CSV2_7,CSV2_IN_ADVANCED_GROUP_CSV2_7,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_7,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_7,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_7,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_7,CSV2_IN_FIELD_NAMES_GROUP_CSV2_7,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_7,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_7,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_7,CSV2_IN_FIELD_VALUES_GROUP_CSV2_7,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_7,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_7,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_7,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_7,CSV2_IN_ENCODING_GROUP_CSV2_7,CSV2_IN_ENCODING_CSV2_7,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_7,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_7,CSV2_IN_READ_SKIPPED_LINES_CSV2_7,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_7,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2
+GUI IGNORE SourceDataset_CSV2_4,CSV2_IN_FIELDS_GROUP_CSV2_4,CSV2_IN_DELIMITER_CSV2_4,CSV2_IN_FIELD_NAMES_LINE_CSV2_4,CSV2_IN_DATA_START_LINE_CSV2_4,CSV2_IN_SPATIAL_GROUP_CSV2_4,CSV2_IN_COORDINATE_SYSTEM_CSV2_4,CSV2_IN_ADVANCED_GROUP_CSV2_4,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_4,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_4,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_4,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_4,CSV2_IN_FIELD_NAMES_GROUP_CSV2_4,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_4,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_4,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_4,CSV2_IN_FIELD_VALUES_GROUP_CSV2_4,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_4,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_4,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_4,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_4,CSV2_IN_ENCODING_GROUP_CSV2_4,CSV2_IN_ENCODING_CSV2_4,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_4,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_4,CSV2_IN_READ_SKIPPED_LINES_CSV2_4,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_4,SourceDataset_CSV2_2,CSV2_IN_FIELDS_GROUP_CSV2_2,CSV2_IN_DELIMITER_CSV2_2,CSV2_IN_FIELD_NAMES_LINE_CSV2_2,CSV2_IN_DATA_START_LINE_CSV2_2,CSV2_IN_SPATIAL_GROUP_CSV2_2,CSV2_IN_COORDINATE_SYSTEM_CSV2_2,CSV2_IN_ADVANCED_GROUP_CSV2_2,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_2,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_2,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_2,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_2,CSV2_IN_FIELD_NAMES_GROUP_CSV2_2,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_2,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_2,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_2,CSV2_IN_FIELD_VALUES_GROUP_CSV2_2,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_2,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_2,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_2,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_2,CSV2_IN_ENCODING_GROUP_CSV2_2,CSV2_IN_ENCODING_CSV2_2,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_2,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_2,CSV2_IN_READ_SKIPPED_LINES_CSV2_2,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_2,SourceDataset_CSV2_1,CSV2_IN_FIELDS_GROUP_CSV2_1,CSV2_IN_DELIMITER_CSV2_1,CSV2_IN_FIELD_NAMES_LINE_CSV2_1,CSV2_IN_DATA_START_LINE_CSV2_1,CSV2_IN_SPATIAL_GROUP_CSV2_1,CSV2_IN_COORDINATE_SYSTEM_CSV2_1,CSV2_IN_ADVANCED_GROUP_CSV2_1,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_1,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_1,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_1,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_1,CSV2_IN_FIELD_NAMES_GROUP_CSV2_1,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_1,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_1,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_1,CSV2_IN_FIELD_VALUES_GROUP_CSV2_1,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_1,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_1,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_1,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_1,CSV2_IN_ENCODING_GROUP_CSV2_1,CSV2_IN_ENCODING_CSV2_1,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_1,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_1,CSV2_IN_READ_SKIPPED_LINES_CSV2_1,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_1,SourceDataset_CSV2_3,CSV2_IN_FIELDS_GROUP_CSV2_3,CSV2_IN_DELIMITER_CSV2_3,CSV2_IN_FIELD_NAMES_LINE_CSV2_3,CSV2_IN_DATA_START_LINE_CSV2_3,CSV2_IN_SPATIAL_GROUP_CSV2_3,CSV2_IN_COORDINATE_SYSTEM_CSV2_3,CSV2_IN_ADVANCED_GROUP_CSV2_3,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_3,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_3,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_3,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_3,CSV2_IN_FIELD_NAMES_GROUP_CSV2_3,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_3,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_3,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_3,CSV2_IN_FIELD_VALUES_GROUP_CSV2_3,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_3,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_3,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_3,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_3,CSV2_IN_ENCODING_GROUP_CSV2_3,CSV2_IN_ENCODING_CSV2_3,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_3,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_3,CSV2_IN_READ_SKIPPED_LINES_CSV2_3,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_3,SourceDataset_CSV2_6,CSV2_IN_FIELDS_GROUP_CSV2_6,CSV2_IN_DELIMITER_CSV2_6,CSV2_IN_FIELD_NAMES_LINE_CSV2_6,CSV2_IN_DATA_START_LINE_CSV2_6,CSV2_IN_SPATIAL_GROUP_CSV2_6,CSV2_IN_COORDINATE_SYSTEM_CSV2_6,CSV2_IN_ADVANCED_GROUP_CSV2_6,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_6,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_6,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_6,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_6,CSV2_IN_FIELD_NAMES_GROUP_CSV2_6,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_6,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_6,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_6,CSV2_IN_FIELD_VALUES_GROUP_CSV2_6,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_6,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_6,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_6,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_6,CSV2_IN_ENCODING_GROUP_CSV2_6,CSV2_IN_ENCODING_CSV2_6,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_6,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_6,CSV2_IN_READ_SKIPPED_LINES_CSV2_6,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_6,SourceDataset_CSV2_5,CSV2_IN_FIELDS_GROUP_CSV2_5,CSV2_IN_DELIMITER_CSV2_5,CSV2_IN_FIELD_NAMES_LINE_CSV2_5,CSV2_IN_DATA_START_LINE_CSV2_5,CSV2_IN_SPATIAL_GROUP_CSV2_5,CSV2_IN_COORDINATE_SYSTEM_CSV2_5,CSV2_IN_ADVANCED_GROUP_CSV2_5,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_5,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_5,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_5,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_5,CSV2_IN_FIELD_NAMES_GROUP_CSV2_5,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_5,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_5,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_5,CSV2_IN_FIELD_VALUES_GROUP_CSV2_5,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_5,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_5,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_5,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_5,CSV2_IN_ENCODING_GROUP_CSV2_5,CSV2_IN_ENCODING_CSV2_5,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_5,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_5,CSV2_IN_READ_SKIPPED_LINES_CSV2_5,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_5,SourceDataset_CSV2_7,CSV2_IN_FIELDS_GROUP_CSV2_7,CSV2_IN_DELIMITER_CSV2_7,CSV2_IN_FIELD_NAMES_LINE_CSV2_7,CSV2_IN_DATA_START_LINE_CSV2_7,CSV2_IN_SPATIAL_GROUP_CSV2_7,CSV2_IN_COORDINATE_SYSTEM_CSV2_7,CSV2_IN_ADVANCED_GROUP_CSV2_7,CSV2_IN_FIELD_SEPARATION_GROUP_CSV2_7,CSV2_IN_SKIP_DUPLICATE_DELIMITERS_CSV2_7,CSV2_IN_FIELD_QUALIFIER_CHARACTER_CSV2_7,CSV2_IN_FIELD_QUALIFIER_ESCAPE_CHARACTER_CSV2_7,CSV2_IN_FIELD_NAMES_GROUP_CSV2_7,CSV2_IN_CASE_SENSITIVE_FIELD_NAMES_CSV2_7,CSV2_IN_ENFORCE_STRICT_SCHEMA_CSV2_7,CSV2_IN_TRIM_FIELD_NAME_WHITESPACE_CSV2_7,CSV2_IN_FIELD_VALUES_GROUP_CSV2_7,CSV2_IN_READ_EMPTY_VALUES_AS_CSV2_7,CSV2_IN_TRIM_FIELD_VALUE_QUALIFIERS_CSV2_7,CSV2_IN_TRIM_FIELD_VALUE_WHITESPACE_CSV2_7,CSV2_IN_MAX_QUALIFIED_FIELD_SIZE_MB_CSV2_7,CSV2_IN_ENCODING_GROUP_CSV2_7,CSV2_IN_ENCODING_CSV2_7,CSV2_IN_PRESERVE_SOURCE_ENCODING_CSV2_7,CSV2_IN_SKIPPED_LINES_GROUP_CSV2_7,CSV2_IN_READ_SKIPPED_LINES_CSV2_7,CSV2_IN_NETWORK_AUTHENTICATION_CSV2_7,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4
 # ============================================================================
 DEFAULT_MACRO SourceDataset_CSV2_9 C:\Users\mesch\OneDrive\Desktop\projet_gmq230\data\open-meteo-locations.txt
 DEFAULT_MACRO SourceDataset_CSV2_11 C:\Users\mesch\OneDrive\Desktop\projet_gmq230\data\stfrancois_elev\stfrancois_elev\030234\030234_historique.csv
@@ -2938,6 +3491,12 @@ PRIMARY_DEST_GEN_DIRECTIVES{0} _CS_SPATIAL_GROUP,,gbq_spatial_type,GEOGRAPHY,GBQ
 PRIMARY_DEST_TYPE{1} SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY
 PRIMARY_DEST_KEYWORD{1} SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2
 PRIMARY_DEST_GEN_DIRECTIVES{1} _CS_SPATIAL_GROUP,,gbq_spatial_type,GEOGRAPHY,GBQ_CONNECTION,mesch<lt>space<gt>Google<lt>space<gt>BigQuery<lt>space<gt><lt>openparen<gt>safe.google-bigquery<lt>closeparen<gt>,GBQ_CREDENTIAL_SOURCE,WEBCONN,gbq_dest_dataset,riviere_st_francois,GBQ_PROJECT_ID,gmq230projetsession,gbq_table_split_threshold,0,gbq_spatial_col,geom,gbq_dest_method,WRITE_TRUNCATE,COORDINATE_SYSTEM,EPSG:4326,ALWAYS_CREATE_FEATURE_TYPES,NO,ADVANCED,FME_DISCLOSURE_CLOSED,gbq_errors_allowed,0,ADD_WRITER_NEXT_ACTION,automatic
+PRIMARY_DEST_TYPE{2} SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY
+PRIMARY_DEST_KEYWORD{2} SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3
+PRIMARY_DEST_GEN_DIRECTIVES{2} _CS_SPATIAL_GROUP,,gbq_spatial_type,GEOGRAPHY,GBQ_CONNECTION,mesch<lt>space<gt>Google<lt>space<gt>BigQuery<lt>space<gt><lt>openparen<gt>safe.google-bigquery<lt>closeparen<gt>,GBQ_CREDENTIAL_SOURCE,WEBCONN,gbq_dest_dataset,riviere_st_francois,GBQ_PROJECT_ID,gmq230projetsession,gbq_table_split_threshold,0,gbq_spatial_col,geom,gbq_dest_method,WRITE_TRUNCATE,COORDINATE_SYSTEM,EPSG:4326,ALWAYS_CREATE_FEATURE_TYPES,NO,ADVANCED,FME_DISCLOSURE_CLOSED,gbq_errors_allowed,0,ADD_WRITER_NEXT_ACTION,automatic
+PRIMARY_DEST_TYPE{3} SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY
+PRIMARY_DEST_KEYWORD{3} SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4
+PRIMARY_DEST_GEN_DIRECTIVES{3} _CS_SPATIAL_GROUP,,gbq_spatial_type,GEOGRAPHY,GBQ_CONNECTION,mesch<lt>space<gt>Google<lt>space<gt>BigQuery<lt>space<gt><lt>openparen<gt>safe.google-bigquery<lt>closeparen<gt>,GBQ_CREDENTIAL_SOURCE,WEBCONN,gbq_dest_dataset,riviere_st_francois,GBQ_PROJECT_ID,gmq230projetsession,gbq_table_split_threshold,0,gbq_spatial_col,geom,gbq_dest_method,WRITE_TRUNCATE,COORDINATE_SYSTEM,EPSG:4326,ALWAYS_CREATE_FEATURE_TYPES,NO,ADVANCED,FME_DISCLOSURE_CLOSED,gbq_errors_allowed,0,ADD_WRITER_NEXT_ACTION,automatic
 #! END_WB_HEADER
 #! START_WB_HEADER
 MACRO WB_KEYWORD "CSV2_4"
@@ -4022,6 +4581,80 @@ SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2_GENERATE_FME_BUILD_NUM 26589
 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2_DATASET "$(DestDataset_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2)"
 #! END_DEST_HEADER
 #! START_WB_HEADER
+MACRO WB_KEYWORD "SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3"
+#! END_WB_HEADER
+#! START_DEST_HEADER SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3
+#! END_DEST_HEADER
+#! START_WB_HEADER
+DEFAULT_MACRO DestDataset
+INCLUDE [ if {"$(DestDataset)" != ""} {                          \
+ puts {DEFAULT_MACRO DestDataset_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 $(DestDataset)}         \
+ } ]
+#! END_WB_HEADER
+#! START_DEST_HEADER SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3
+DEFAULT_MACRO DestDataset_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 NULL
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 
+GUI OPTIONAL DISCLOSUREGROUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GOOGLE_FILE Service Connection
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 WEBCONN
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_GBQ_CREDENTIAL_SOURCE "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3)"
+GUI ACTIVECHOICE_LOOKUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 Web<space>Connection,WEBCONN%Application<space>Default<space>Credentials,ENVVAR,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 Credential Source:
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 mesch<space>Google<space>BigQuery<space><openparen>safe.google-bigquery<closeparen>
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_GBQ_CONNECTION "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3)"
+GUI NAMED_CONNECTION_ENCODED SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 "safe.google-bigquery.Google BigQuery" Account:
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 gmq230projetsession
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_GBQ_PROJECT_ID "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3)"
+GUI OPTIONAL DYNAMIC_SINGLE_SELECT SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 <Unused>,GBQ_CONNECTION,$[SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3],RETRIEVE_PROJECTS,YES,GBQ_CREDENTIAL_SOURCE,$[SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3],_FORMAT_OVERRIDE_,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY Project:
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 
+GUI OPTIONAL DISCLOSUREGROUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_dest_method%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_dest_dataset%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_errors_allowed%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_table_split_threshold Write Options
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 
+GUI OPTIONAL DISCLOSUREGROUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_COORDINATE_SYSTEM%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_spatial_type%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_spatial_col Spatial
+# This keyword determines whether we enable creating sheets when only
+# receiving a schema feature or not receiving any data.
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 NO
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_ALWAYS_CREATE_FEATURE_TYPES "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3)"
+GUI LOOKUP_CHOICE SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 YES,YES%NO,NO Always Create Tables
+# ============================================================================
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_GENERATE_FME_BUILD_NUM 26589
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_DATASET "$(DestDataset_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3)"
+#! END_DEST_HEADER
+#! START_WB_HEADER
+MACRO WB_KEYWORD "SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4"
+#! END_WB_HEADER
+#! START_DEST_HEADER SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4
+#! END_DEST_HEADER
+#! START_WB_HEADER
+DEFAULT_MACRO DestDataset
+INCLUDE [ if {"$(DestDataset)" != ""} {                          \
+ puts {DEFAULT_MACRO DestDataset_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 $(DestDataset)}         \
+ } ]
+#! END_WB_HEADER
+#! START_DEST_HEADER SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4
+DEFAULT_MACRO DestDataset_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 NULL
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 
+GUI OPTIONAL DISCLOSUREGROUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_FME_CONNECTION_GROUP_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GOOGLE_FILE Service Connection
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 WEBCONN
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_GBQ_CREDENTIAL_SOURCE "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4)"
+GUI ACTIVECHOICE_LOOKUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 Web<space>Connection,WEBCONN%Application<space>Default<space>Credentials,ENVVAR,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 Credential Source:
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 mesch<space>Google<space>BigQuery<space><openparen>safe.google-bigquery<closeparen>
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_GBQ_CONNECTION "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4)"
+GUI NAMED_CONNECTION_ENCODED SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 "safe.google-bigquery.Google BigQuery" Account:
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 gmq230projetsession
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_GBQ_PROJECT_ID "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4)"
+GUI OPTIONAL DYNAMIC_SINGLE_SELECT SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_PROJECT_ID_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 <Unused>,GBQ_CONNECTION,$[SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CONNECTION_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4],RETRIEVE_PROJECTS,YES,GBQ_CREDENTIAL_SOURCE,$[SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_GBQ_CREDENTIAL_SOURCE_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4],_FORMAT_OVERRIDE_,SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY Project:
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 
+GUI OPTIONAL DISCLOSUREGROUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_DEST_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_dest_method%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_dest_dataset%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_errors_allowed%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_table_split_threshold Write Options
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 
+GUI OPTIONAL DISCLOSUREGROUP SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_SPATIAL_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_COORDINATE_SYSTEM%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_spatial_type%SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_gbq_spatial_col Spatial
+# This keyword determines whether we enable creating sheets when only
+# receiving a schema feature or not receiving any data.
+DEFAULT_MACRO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 NO
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_ALWAYS_CREATE_FEATURE_TYPES "$(SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4)"
+GUI LOOKUP_CHOICE SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_OUT_ALWAYS_CREATE_FEATURE_TYPES_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 YES,YES%NO,NO Always Create Tables
+# ============================================================================
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_GENERATE_FME_BUILD_NUM 26589
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_DATASET "$(DestDataset_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4)"
+#! END_DEST_HEADER
+#! START_WB_HEADER
 #! END_WB_HEADER
 #! END_HEADER
 
@@ -4045,6 +4678,8 @@ DEFAULT_MACRO DATASET_KEYWORD_CSV2_5 CSV2_5
 DEFAULT_MACRO DATASET_KEYWORD_CSV2_7 CSV2_7
 DEFAULT_MACRO DATASET_KEYWORD_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1
 DEFAULT_MACRO DATASET_KEYWORD_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2
+DEFAULT_MACRO DATASET_KEYWORD_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3
+DEFAULT_MACRO DATASET_KEYWORD_SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4
 # -------------------------------------------------------------------------
 
 CSV2_4_READER_META_ATTRIBUTES fme_feature_type
@@ -4077,6 +4712,8 @@ CSV2_7_READER_META_ATTRIBUTES fme_feature_type
 
 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1_COORDINATE_SYSTEM EPSG:4326
 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2_COORDINATE_SYSTEM EPSG:4326
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_COORDINATE_SYSTEM EPSG:4326
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_COORDINATE_SYSTEM EPSG:4326
 MULTI_READER_CONTINUE_ON_READER_FAILURE No
 
 # -------------------------------------------------------------------------
@@ -4094,7 +4731,7 @@ CSV2_5_MERGE_DEF CSV2_5::open-meteo-precipitations EXACT open-meteo-precipitatio
 CSV2_7_MERGE_DEF CSV2_7::stations_hydrometriques EXACT stations_hydrometriques DEFLINE fme_attribute_reading,defined,no,varchar<openparen>6<closeparen>,troncon_associe,varchar<openparen>9<closeparen>,nom,varchar<openparen>41<closeparen>,type,varchar<openparen>16<closeparen>,description,varchar<openparen>83<closeparen>,cours_eau,varchar<openparen>36<closeparen>,superficie,real32,latitude,real64,longitude,real64,regime,varchar<openparen>14<closeparen>,etat,varchar<openparen>7<closeparen>,lien_historique,varchar<openparen>93<closeparen>,lien_suivi_hydro,varchar<openparen>75<closeparen>,prev_hydrologique,varchar<openparen>88<closeparen>,prev_hydraulique,varchar<openparen>88<closeparen>,debut,uint32,fin,uint32,combinaison,varchar<openparen>30<closeparen>
 # -------------------------------------------------------------------------
 
-FACTORY_DEF * TeeFactory    FACTORY_NAME "open-meteo-precipitations_CSV2_5 Splitter"    INPUT FEATURE_TYPE open-meteo-precipitations
+FACTORY_DEF * TeeFactory    FACTORY_NAME "open-meteo-precipitations_CSV2_5 Splitter"    INPUT FEATURE_TYPE open-meteo-precipitations    OUTPUT FEATURE_TYPE open-meteo-precipitations_CSV2_5
 # -------------------------------------------------------------------------
 
 FACTORY_DEF * TeeFactory    FACTORY_NAME "stations_hydrometriques_CSV2_7 Splitter"    INPUT FEATURE_TYPE stations_hydrometriques    OUTPUT FEATURE_TYPE stations_hydrometriques_CSV2_7
@@ -4112,7 +4749,7 @@ FACTORY_DEF * TeeFactory    FACTORY_NAME "030234_historique_CSV2_4 Splitter"    
 FACTORY_DEF * TeeFactory    FACTORY_NAME "030206_historique_CSV2_1 Splitter"    INPUT FEATURE_TYPE 030206_historique    OUTPUT FEATURE_TYPE 030206_historique_CSV2_1
 # -------------------------------------------------------------------------
 
-FACTORY_DEF * TeeFactory    FACTORY_NAME "open-meteo-temperature_CSV2_6 Splitter"    INPUT FEATURE_TYPE open-meteo-temperature
+FACTORY_DEF * TeeFactory    FACTORY_NAME "open-meteo-temperature_CSV2_6 Splitter"    INPUT FEATURE_TYPE open-meteo-temperature    OUTPUT FEATURE_TYPE open-meteo-temperature_CSV2_6
 DEFAULT_MACRO WB_CURRENT_CONTEXT
 # -------------------------------------------------------------------------
 FACTORY_DEF {*} TestFactory    FACTORY_NAME { Tester_2 }    INPUT  FEATURE_TYPE stations_hydrometriques_CSV2_7    TEST { "@EvaluateExpression(FDIV,STRING_ENCODED,<at>Value<openparen>no<closeparen>,Tester_2)" = 030206 ENCODED } TEST { "@EvaluateExpression(FDIV,STRING_ENCODED,<at>Value<openparen>no<closeparen>,Tester_2)" = 030208 ENCODED } TEST { "@EvaluateExpression(FDIV,STRING_ENCODED,<at>Value<openparen>no<closeparen>,Tester_2)" = 030234 ENCODED }    BOOLEAN_OPERATOR { OR }    COMPOSITE_TEST_EXPR { "<Unused>" }    PRESERVE_FEATURE_ORDER { PER_OUTPUT_PORT }    OUTPUT { PASSED FEATURE_TYPE Tester_2_PASSED         }
@@ -4131,7 +4768,15 @@ FACTORY_DEF {*} ReprojectFactory    FACTORY_NAME { Reprojector_2 }    INPUT  FEA
 DEFAULT_MACRO _WB_BYPASS_TERMINATION No
 FACTORY_DEF * TeeFactory FACTORY_NAME Reprojector_2_<Rejected> INPUT FEATURE_TYPE Reprojector_2_<REJECTED>  NO_LOGGING   OUTPUT FAILED FEATURE_TYPE * @Abort(ENCODED, Reprojector_2<space>output<space>a<space><lt>Rejected<gt><space>feature.<space><space>To<space>continue<space>translation<space>when<space>features<space>are<space>rejected<comma><space>change<space><apos>Workspace<space>Parameters<apos><space><gt><space>Log<space>and<space>Troubleshoot<space><gt><space><apos>Rejected<space>Feature<space>Handling<apos><space>to<space><apos>Continue<space>Translation<apos>)
 # -------------------------------------------------------------------------
-FACTORY_DEF {*} AttrSetFactory    COMMAND_PARM_EVALUATION SINGLE_PASS    FACTORY_NAME { AttributeManager }    INPUT  FEATURE_TYPE 030234_historique_CSV2_4    INPUT  FEATURE_TYPE 030208_historique_CSV2_2    INPUT  FEATURE_TYPE 030206_historique_CSV2_1    MULTI_FEATURE_MODE { NO }    NULL_ATTR_MODE { NO_OP }    ATTRSET_CREATE_DIRECTIVES _PROPAGATE_MISSING_FDIV    ACTION_COLUMN 4    DEF_VAL_COLUMN 2    NUM_OF_COLUMNS 5    MISSING_INPUT_ATTR_HANDLING RENAME_SET_VALUE REMOVE    ATTR_ACTION { "Station" "Station" "" "varchar(200)" "NO_OP" }      ATTR_ACTION { "Date" "Date" "" "varchar<openparen>10<closeparen>" "NO_OP" }      ATTR_ACTION { "D<u00e9>bit<space><openparen>m<u00b3><solidus>s<closeparen>" "D<u00e9>bit<space><openparen>m<u00b3><solidus>s<closeparen>" "" "real32" "NO_OP" }      ATTR_ACTION { "Remarque_Q" "Remarque_Q" "" "varchar<openparen>2<closeparen>" "NO_OP" }      ATTR_ACTION { "Niveau<space><openparen>m<closeparen>" "Niveau<space><openparen>m<closeparen>" "" "real32" "NO_OP" }      ATTR_ACTION { "Remarque_N" "Remarque_N" "" "varchar<openparen>2<closeparen>" "NO_OP" }    OUTPUT { OUTPUT FEATURE_TYPE AttributeManager_OUTPUT        }
+FACTORY_DEF {*} FeatureJoinerFactory    FACTORY_NAME { FeatureJoiner }    FLUSH_WHEN_GROUPS_CHANGE { <Unused> }    INPUT LEFT FEATURE_TYPE open-meteo-precipitations_CSV2_5    INPUT RIGHT FEATURE_TYPE open-meteo-temperature_CSV2_6    JOIN_MODE { Inner }    JOIN_KEYS { location_id location_id AUTO time time AUTO }    ATTR_CONFLICT_RES { USE_LEFT }    PRESERVE_VALUES_FROM_UNJOINED_FEATURES { YES }    GEOMETRY_HANDLING { USE_LEFT }    OUTPUT { JOINED FEATURE_TYPE FeatureJoiner_JOINED        }    OUTPUT { <REJECTED> FEATURE_TYPE FeatureJoiner_<REJECTED>        }
+DEFAULT_MACRO _WB_BYPASS_TERMINATION No
+FACTORY_DEF * TeeFactory FACTORY_NAME FeatureJoiner_<Rejected> INPUT FEATURE_TYPE FeatureJoiner_<REJECTED>  NO_LOGGING   OUTPUT FAILED FEATURE_TYPE * @Abort(ENCODED, FeatureJoiner<space>output<space>a<space><lt>Rejected<gt><space>feature.<space><space>To<space>continue<space>translation<space>when<space>features<space>are<space>rejected<comma><space>change<space><apos>Workspace<space>Parameters<apos><space><gt><space>Log<space>and<space>Troubleshoot<space><gt><space><apos>Rejected<space>Feature<space>Handling<apos><space>to<space><apos>Continue<space>Translation<apos>)
+# -------------------------------------------------------------------------
+FACTORY_DEF {*} AttrSetFactory    COMMAND_PARM_EVALUATION SINGLE_PASS    FACTORY_NAME { AttributeManager_6 }    INPUT  FEATURE_TYPE FeatureJoiner_JOINED    MULTI_FEATURE_MODE { NO }    NULL_ATTR_MODE { NO_OP }    ATTRSET_CREATE_DIRECTIVES _PROPAGATE_MISSING_FDIV    ACTION_COLUMN 4    DEF_VAL_COLUMN 2    NUM_OF_COLUMNS 5    MISSING_INPUT_ATTR_HANDLING RENAME_SET_VALUE REMOVE    ATTR_ACTION { "location_id" "location_id" "" "uint32" "NO_OP" }      ATTR_ACTION { "time" "date" "" "date" "RENAME_SET_VALUE" }      ATTR_ACTION { "precipitation_sum<space><openparen>mm<closeparen>" "precip_mm" "" "real32" "RENAME_SET_VALUE" }      ATTR_ACTION { "rain_sum<space><openparen>mm<closeparen>" "pluie_mm" "" "real32" "RENAME_SET_VALUE" }      ATTR_ACTION { "snowfall_sum<space><openparen>cm<closeparen>" "neige_cm" "" "real32" "RENAME_SET_VALUE" }      ATTR_ACTION { "temperature_2m_max<space><openparen><u00b0>C<closeparen>" "temp_max" "" "real32" "RENAME_SET_VALUE" }      ATTR_ACTION { "temperature_2m_min<space><openparen><u00b0>C<closeparen>" "neige_max" "" "real32" "RENAME_SET_VALUE" }      ATTR_ACTION { "temperature_2m_mean<space><openparen><u00b0>C<closeparen>" "temp_moy" "" "real32" "RENAME_SET_VALUE" }    OUTPUT { OUTPUT FEATURE_TYPE AttributeManager_6_OUTPUT        }
+# -------------------------------------------------------------------------
+FACTORY_DEF {*} DuplicateRemoverFactory    FACTORY_NAME { DuplicateFilter_2 }    COMMAND_PARM_EVALUATION SINGLE_PASS    SUPPORTS_FEATURE_TABLES    INPUT  FEATURE_TYPE AttributeManager_6_OUTPUT    KEY_ATTRIBUTES { date location_id }    INPUT_IS_ORDERED { NO }    PRESERVE_FEATURE_ORDER { PER_OUTPUT_PORT }    OUTPUT { UNIQUE FEATURE_TYPE DuplicateFilter_2_UNIQUE         }
+# -------------------------------------------------------------------------
+FACTORY_DEF {*} AttrSetFactory    COMMAND_PARM_EVALUATION SINGLE_PASS    FACTORY_NAME { AttributeManager }    INPUT  FEATURE_TYPE 030234_historique_CSV2_4    INPUT  FEATURE_TYPE 030208_historique_CSV2_2    INPUT  FEATURE_TYPE 030206_historique_CSV2_1    MULTI_FEATURE_MODE { NO }    NULL_ATTR_MODE { NO_OP }    ATTRSET_CREATE_DIRECTIVES _PROPAGATE_MISSING_FDIV    ACTION_COLUMN 4    DEF_VAL_COLUMN 2    NUM_OF_COLUMNS 5    MISSING_INPUT_ATTR_HANDLING RENAME_SET_VALUE REMOVE    ATTR_ACTION { "Station" "Station" "" "varchar<openparen>200<closeparen>" "NO_OP" }      ATTR_ACTION { "Date" "Date" "" "varchar<openparen>10<closeparen>" "NO_OP" }      ATTR_ACTION { "D<u00e9>bit<space><openparen>m<u00b3><solidus>s<closeparen>" "D<u00e9>bit<space><openparen>m<u00b3><solidus>s<closeparen>" "" "real32" "NO_OP" }      ATTR_ACTION { "Remarque_Q" "Remarque_Q" "" "varchar<openparen>2<closeparen>" "NO_OP" }      ATTR_ACTION { "Niveau<space><openparen>m<closeparen>" "Niveau<space><openparen>m<closeparen>" "" "real32" "NO_OP" }      ATTR_ACTION { "Remarque_N" "Remarque_N" "" "varchar<openparen>2<closeparen>" "NO_OP" }    OUTPUT { OUTPUT FEATURE_TYPE AttributeManager_OUTPUT        }
 # -------------------------------------------------------------------------
 FACTORY_DEF {*} DateTimeConverterFactory    FACTORY_NAME { DateTimeConverter }    DATETIME_ATTR { "Date" }    IN_FORMAT { "%Y<solidus>%m<solidus>%d" }    OUT_FORMAT { "%Y%m%d" }    REPAIR_INPUT { "YES" }    PASSTHROUGH { "NO" }    INPUT  FEATURE_TYPE AttributeManager_OUTPUT    OUTPUT { OUTPUT FEATURE_TYPE DateTimeConverter_OUTPUT        }    OUTPUT { REJECTED FEATURE_TYPE DateTimeConverter_<REJECTED>        }
 DEFAULT_MACRO _WB_BYPASS_TERMINATION No
@@ -4139,7 +4784,11 @@ FACTORY_DEF * TeeFactory FACTORY_NAME DateTimeConverter_<Rejected> INPUT FEATURE
 # -------------------------------------------------------------------------
 FACTORY_DEF {*} TestFactory    FACTORY_NAME { Tester }    INPUT  FEATURE_TYPE DateTimeConverter_OUTPUT    TEST { "@EvaluateExpression(FDIV,STRING_ENCODED,<at>Value<openparen>Date<closeparen>,Tester)" > 19631231 ENCODED }    BOOLEAN_OPERATOR { OR }    COMPOSITE_TEST_EXPR { "<Unused>" }    PRESERVE_FEATURE_ORDER { PER_OUTPUT_PORT }    OUTPUT { PASSED FEATURE_TYPE Tester_PASSED         }
 # -------------------------------------------------------------------------
-FACTORY_DEF {*} NullAttributeMapperFactory    FACTORY_NAME { NullAttributeMapper }    INPUT  FEATURE_TYPE Tester_PASSED    ATTRCHOICE { SELECTED }    ATTRLIST { D<u00e9>bit<space><openparen>m<u00b3><solidus>s<closeparen> Niveau<space><openparen>m<closeparen> Remarque_N Remarque_Q }    SOURCE_ATTR_VAL { SETNULL EMPTY MISSINGATTR }    OTHER_VAL { "" }    REG_EXPR { "" }    NULL_TREATMENT { SETNULL }    NEW_VAL { "<Unused>" }
+FACTORY_DEF {*} NullAttributeMapperFactory    FACTORY_NAME { NullAttributeMapper }    INPUT  FEATURE_TYPE Tester_PASSED    ATTRCHOICE { SELECTED }    ATTRLIST { D<u00e9>bit<space><openparen>m<u00b3><solidus>s<closeparen> Niveau<space><openparen>m<closeparen> Remarque_N Remarque_Q }    SOURCE_ATTR_VAL { SETNULL EMPTY MISSINGATTR }    OTHER_VAL { "" }    REG_EXPR { "" }    NULL_TREATMENT { SETNULL }    NEW_VAL { "<Unused>" }    OUTPUT { OUTPUT FEATURE_TYPE NullAttributeMapper_OUTPUT }
+# -------------------------------------------------------------------------
+FACTORY_DEF {*} AttrSetFactory    COMMAND_PARM_EVALUATION SINGLE_PASS    FACTORY_NAME { AttributeRenamer_2 }    INPUT  FEATURE_TYPE NullAttributeMapper_OUTPUT 	ATTRSET_CREATE_DIRECTIVES _PROPAGATE_MISSING_FDIV    MISSING_INPUT_ATTR_HANDLING { RENAME_SET_DEFAULT REMOVE }    KEEP_OUTPUT_ATTRS_ONLY { no } 	ATTR_ACTION { "Station" "station_id" "RENAME_SET_DEFAULT" "" }      ATTR_ACTION { "Remarque_N" "remarque_niveau" "RENAME_SET_DEFAULT" "" }      ATTR_ACTION { "Remarque_Q" "remarque_debit" "RENAME_SET_DEFAULT" "" }    OUTPUT { OUTPUT FEATURE_TYPE AttributeRenamer_2_OUTPUT        }
+# -------------------------------------------------------------------------
+FACTORY_DEF {*} DuplicateRemoverFactory    FACTORY_NAME { DuplicateFilter }    COMMAND_PARM_EVALUATION SINGLE_PASS    SUPPORTS_FEATURE_TABLES    INPUT  FEATURE_TYPE AttributeRenamer_2_OUTPUT    KEY_ATTRIBUTES { Date station_id }    INPUT_IS_ORDERED { NO }    PRESERVE_FEATURE_ORDER { PER_OUTPUT_PORT }    OUTPUT { UNIQUE FEATURE_TYPE DuplicateFilter_UNIQUE         }
 # -------------------------------------------------------------------------
 MACRO VertexCreator_RemoveSourceAttrX
 MACRO VertexCreator_RemoveSourceAttrY
@@ -4172,7 +4821,7 @@ FACTORY_DEF {*} AttrSetFactory    COMMAND_PARM_EVALUATION SINGLE_PASS    FACTORY
 FACTORY_DEF {*} AttrSetFactory    COMMAND_PARM_EVALUATION SINGLE_PASS    FACTORY_NAME { AttributeRenamer }    INPUT  FEATURE_TYPE AttributeManager_5_OUTPUT 	ATTRSET_CREATE_DIRECTIVES _PROPAGATE_MISSING_FDIV    MISSING_INPUT_ATTR_HANDLING { RENAME_SET_DEFAULT REMOVE }    KEEP_OUTPUT_ATTRS_ONLY { no } 	ATTR_ACTION { "cours_eau" "riviere" "RENAME_SET_DEFAULT" "" }      ATTR_ACTION { "description" "emplacement" "RENAME_SET_DEFAULT" "" }      ATTR_ACTION { "superficie" "superficie_by_km2" "RENAME_SET_DEFAULT" "" }    OUTPUT { OUTPUT FEATURE_TYPE AttributeRenamer_OUTPUT        }
 # -------------------------------------------------------------------------
 
-FACTORY_DEF * RoutingFactory FACTORY_NAME "Destination Feature Type Routing Correlator"   COMMAND_PARM_EVALUATION SINGLE_PASS   INPUT FEATURE_TYPE *    ROUTE FME_GENERIC AttributeRenamer_OUTPUT TO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,1,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>dim_station<closeparen> COORDINATE_SYSTEM EPSG:4326 GEOMETRY    ROUTE FME_GENERIC AttributeManager_2_OUTPUT_0_izcfsnZ6XHk= TO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,0,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>dim_point_meteo<closeparen> COORDINATE_SYSTEM EPSG:4326 GEOMETRY   FEATURE_TYPE_ATTRIBUTE __wb_out_feat_type__   OUTPUT ROUTED FEATURE_TYPE *    OUTPUT NOT_ROUTED FEATURE_TYPE __nuke_me__ @Tcl2("FME_StatMessage 818059 [FME_GetAttribute fme_template_feature_type] 818060 818061 fme_warn")
+FACTORY_DEF * RoutingFactory FACTORY_NAME "Destination Feature Type Routing Correlator"   COMMAND_PARM_EVALUATION SINGLE_PASS   INPUT FEATURE_TYPE *    ROUTE FME_GENERIC AttributeRenamer_OUTPUT TO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,1,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>dim_station<closeparen> COORDINATE_SYSTEM EPSG:4326 GEOMETRY    ROUTE FME_GENERIC AttributeManager_2_OUTPUT_0_izcfsnZ6XHk= TO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,0,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>dim_point_meteo<closeparen> COORDINATE_SYSTEM EPSG:4326 GEOMETRY    ROUTE FME_GENERIC DuplicateFilter_UNIQUE TO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY __GO_TO_FINAL_OUTPUT_ROUTER__ <at>CopyAttributes<openparen>ENCODED<comma>D<lt>u00e9<gt>bit__m<lt>u00b3<gt>_s_<comma>D<lt>u00e9<gt>bit<lt>space<gt><lt>openparen<gt>m<lt>u00b3<gt><lt>solidus<gt>s<lt>closeparen<gt><comma>Niveau__m_<comma>Niveau<lt>space<gt><lt>openparen<gt>m<lt>closeparen<gt><closeparen>,multi_writer_id,2,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>fait_hydro<closeparen> COORDINATE_SYSTEM EPSG:4326 GEOMETRY    ROUTE FME_GENERIC DuplicateFilter_2_UNIQUE TO SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY __GO_TO_FINAL_OUTPUT_ROUTER__ multi_writer_id,3,<at>SupplyAttributes<openparen>ENCODED<comma>__wb_out_feat_type__<comma>fait_meteo<closeparen> COORDINATE_SYSTEM EPSG:4326 GEOMETRY   FEATURE_TYPE_ATTRIBUTE __wb_out_feat_type__   OUTPUT ROUTED FEATURE_TYPE *    OUTPUT NOT_ROUTED FEATURE_TYPE __nuke_me__ @Tcl2("FME_StatMessage 818059 [FME_GetAttribute fme_template_feature_type] 818060 818061 fme_warn")
 # -------------------------------------------------------------------------
 
 FACTORY_DEF * TeeFactory   FACTORY_NAME "Final Output Nuker"   INPUT FEATURE_TYPE __nuke_me__
@@ -4181,3 +4830,7 @@ FACTORY_DEF * TeeFactory   FACTORY_NAME "Final Output Nuker"   INPUT FEATURE_TYP
 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_1_DEF dim_point_meteo   gbq_type                     ""   gbq_dest_dataset             riviere_st_francois   gbq_dest_method              WRITE_TRUNCATE   gbq_spatial_col              geom   gbq_spatial_type             GEOGRAPHY   gbq_errors_allowed           0   gbq_table_split_threshold    0   fme_constant_feature_type    YES   location_id                  INTEGER   latitude                     FLOAT64   longitude                    FLOAT64   elevation                    FLOAT
 # -------------------------------------------------------------------------
 SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_2_DEF dim_station   gbq_type                     ""   gbq_dest_dataset             riviere_st_francois   gbq_dest_method              WRITE_TRUNCATE   gbq_spatial_col              geom   gbq_spatial_type             GEOGRAPHY   gbq_errors_allowed           0   gbq_table_split_threshold    0   fme_constant_feature_type    YES   riviere                      STRING   emplacement                  STRING   superficie_by_km2            FLOAT   no                           STRING   regime                       STRING   location_id                  INTEGER
+# -------------------------------------------------------------------------
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_3_DEF fait_hydro   gbq_type                     ""   gbq_dest_dataset             riviere_st_francois   gbq_dest_method              WRITE_TRUNCATE   gbq_spatial_col              geom   gbq_spatial_type             NONE   gbq_errors_allowed           0   gbq_table_split_threshold    0   fme_constant_feature_type    YES   station_id                   STRING   remarque_niveau              STRING   remarque_debit               STRING   Date                         STRING   Débit__m³_s_                 FLOAT   Niveau__m_                   FLOAT
+# -------------------------------------------------------------------------
+SAFE.GOOGLE-BIGQUERY.GOOGLEBIGQUERY_4_DEF fait_meteo   gbq_type                     ""   gbq_dest_dataset             riviere_st_francois   gbq_dest_method              WRITE_TRUNCATE   gbq_spatial_col              geom   gbq_spatial_type             GEOGRAPHY   gbq_errors_allowed           0   gbq_table_split_threshold    0   fme_constant_feature_type    YES   location_id                  INTEGER   date                         DATE   precip_mm                    FLOAT   pluie_mm                     FLOAT   neige_cm                     FLOAT   temp_max                     FLOAT   neige_max                    FLOAT   temp_moy                     FLOAT
