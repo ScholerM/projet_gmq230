@@ -1,0 +1,67 @@
+projet gmq320
+
+dbdiagram.io 
+
+
+
+Table fait_meteo [headercolor:#C0392B] {
+  location_id INT64 [not null]
+  date DATE [not null]
+  precip_mm FLOAT64
+  pluie_mm FLOAT64
+  neige_cm FLOAT64
+  temp_max FLOAT64
+  temp_min FLOAT64
+  temp_moy FLOAT64
+  indexes {
+    (location_id, date) [pk]
+  }
+}
+
+Table fait_hydro [headercolor:#C0392B] {
+  station_id STRING [not null]
+  date DATE [not null]
+  debit_m3s FLOAT64
+  remarque_debit STRING
+  niveau_m FLOAT64
+  remarque_niveau STRING
+  indexes {
+    (station_id, date) [pk]
+  }
+}
+
+Table dim_point_meteo [headercolor:#AAAAAA] {
+  location_id INT64 [pk]
+  latitude FLOAT64
+  longitude FLOAT64
+  elevation FLOAT64
+  geom GEOGRAPHY
+}
+
+Table dim_station [headercolor:#AAAAAA] {
+  station_id STRING [pk]
+  riviere STRING
+  emplacement STRING
+  superficie_bv_km2 FLOAT64
+  regime STRING
+  geom GEOGRAPHY
+  location_id_meteo INT64 [not null]
+}
+
+Table dim_temps [headercolor:#AAAAAA] {
+  date DATE [pk]
+  annee INT64 
+  mois INT64 
+  jour INT64
+  jour_annee INT64
+  saison STRING
+  decennie INT64
+}
+
+
+
+Ref:fait_meteo.location_id  >  dim_point_meteo.location_id
+Ref:fait_meteo.date         >  dim_temps.date
+Ref:fait_hydro.station_id   >  dim_station.station_id
+Ref:fait_hydro.date         >  dim_temps.date
+Ref:dim_station.location_id_meteo >  dim_point_meteo.location_id
