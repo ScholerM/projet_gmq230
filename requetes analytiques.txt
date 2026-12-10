@@ -106,7 +106,7 @@ ORDER BY station_id, annee
 
 
 
-#R4 Q1 pour chaque episode de forte pluie, le délai jusqu'au pic de chaque station
+#R4 Q2 pour chaque episode de forte pluie, le délai jusqu'au pic de chaque station
 
 WITH episodes AS (
 SELECT 
@@ -144,3 +144,26 @@ JOIN `gmq230projetsession.riviere_st_francois.dim_station` s
   ON s.station_id = r.station_id
 GROUP BY r.station_id, s.superficie_bv_km2
 ORDER BY s.superficie_bv_km2;
+
+
+
+
+
+
+PARTIE 4 QUERY LOOKER STUDIO 
+
+CREATE OR REPLACE VIEW `gmq230projetsession.riviere_st_francois.v_dashboard` AS
+SELECT
+  h.*,
+  t.* EXCEPT (date),
+  m.* EXCEPT(location_id, date),
+  s.* EXCEPT(station_id, geom),
+  s.geom AS geom_station,
+  p.* EXCEPT(location_id, geom),
+  p.geom AS geom_pt_meteo
+FROM `gmq230projetsession.riviere_st_francois.fait_hydro` h 
+JOIN `gmq230projetsession.riviere_st_francois.dim_temps` t ON h.date = t.date
+JOIN `gmq230projetsession.riviere_st_francois.dim_station` s ON h.station_id = s.station_id
+LEFT JOIN `gmq230projetsession.riviere_st_francois.dim_point_meteo` p ON s.location_id_meteo = p.location_id
+LEFT JOIN `gmq230projetsession.riviere_st_francois.fait_meteo` m
+  ON m.location_id = p.location_id AND m.date = t.date
