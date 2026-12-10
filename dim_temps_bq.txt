@@ -1,0 +1,15 @@
+CREATE OR REPLACE TABLE `gmq230projetsession.riviere_st_francois.dim_temps` AS 
+SELECT
+  date,
+  EXTRACT(YEAR FROM date) AS annee,
+  EXTRACT(MONTH FROM date) AS mois,
+  EXTRACT(DAY FROM date) AS jour,
+  EXTRACT(DAYOFYEAR FROM date) as jour_annee,
+  CASE 
+    WHEN EXTRACT(MONTH FROM date) IN (12, 1, 2) THEN 'hiver'
+    WHEN EXTRACT(MONTH FROM date) IN (3, 4, 5) THEN 'printemps'
+    WHEN EXTRACT(MONTH FROM date) IN (6, 7, 8) THEN 'ete'
+    ELSE 'automne'
+  END             AS saison,
+  DIV(EXTRACT(YEAR FROM date), 10) * 10 AS decennie
+FROM UNNEST(GENERATE_DATE_ARRAY('1964-01-01', '2026-11-24')) AS date;

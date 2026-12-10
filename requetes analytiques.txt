@@ -1,0 +1,146 @@
+#R1 Q3P1 pour chacune des stations et à chaque année : le jour du pic printanier 
+SELECT
+  h.station_id,
+  t.annee,
+  t.jour_annee AS jour_pic,
+  h.debit_m3s AS debit_pic,
+  h.niveau_m AS niveau_pic,
+  COUNT(*) OVER (PARTITION BY h.station_id, t.annee) AS nb_jours
+FROM `gmq230projetsession.riviere_st_francois.fait_hydro` h
+JOIN `gmq230projetsession.riviere_st_francois.dim_temps` t
+  ON h.date = t.date
+WHERE t.mois BETWEEN 3 AND 6
+  AND h.debit_m3s IS NOT NULL
+QUALIFY ROW_NUMBER() OVER (PARTITION BY h.station_id, t.annee ORDER BY h.debit_m3s DESC) = 1
+ORDER BY h.station_id, t.annee;
+
+
+Regarde 030206 en 1992 : un pic de seulement 145 m³/s, le 26 mai. C'est anormalement bas. J'ai compté dans tes fichiers : cette année-là, il n'y a que 1 jour de débit valide entre mars et juin, sur 122. Le « pic » n'est donc qu'une valeur isolée, pas une vraie crue.
+
+Ce n'est pas un cas unique. Le nombre de jours valides entre mars et juin (sur 122) tombe à :
+
+030206 : 35 en 1967, entre 76 et 81 en 1970, 1971, 1972, 1978 et 2001, et beaucoup d'années entre 90 et 100 ;
+030208 : 79 en 1996, 83 en 2001 ;
+030234 : 75 en 1979, 79 en 1971.
+
+La plupart des jours manquants sont en mars (débit vide l'hiver, à cause de la glace).
+
+
+#R2 Q3P2 la moyenne du jour du pic par décennie, pour voir la tendance 
+
+WITH pics AS (
+SELECT
+  h.station_id,
+  t.annee,
+  t.decennie,
+  t.jour_annee AS jour_pic,
+  h.debit_m3s AS debit_pic,
+  h.niveau_m AS niveau_pic,
+  COUNT(*) OVER (PARTITION BY h.station_id, t.annee) AS nb_jours
+FROM `gmq230projetsession.riviere_st_francois.fait_hydro` h
+JOIN `gmq230projetsession.riviere_st_francois.dim_temps` t
+  ON h.date = t.date
+WHERE t.mois BETWEEN 3 AND 6
+  AND h.debit_m3s IS NOT NULL
+QUALIFY ROW_NUMBER() OVER (PARTITION BY h.station_id, t.annee ORDER BY h.debit_m3s DESC) = 1
+)
+SELECT
+  station_id,
+  decennie,
+  COUNT(*)                     AS nb_annees_valides,
+
+  ROUND(AVG(pics.jour_pic), 1) AS jour_pic_moyen
+FROM pics
+WHERE nb_jours >= 30
+GROUP BY station_id, decennie
+ORDER BY station_id, decennie;
+
+#R3 Q1 Pour chaque année : le jour du début de la fonte comparé au jour et au débit du pic printanier
+
+WITH pics AS (
+SELECT
+  h.station_id,
+  t.annee,
+  t.decennie,
+  t.jour_annee AS jour_pic,
+  h.debit_m3s AS debit_pic,
+  h.niveau_m AS niveau_pic,
+  COUNT(*) OVER (PARTITION BY h.station_id, t.annee) AS nb_jours
+FROM `gmq230projetsession.riviere_st_francois.fait_hydro` h
+JOIN `gmq230projetsession.riviere_st_francois.dim_temps` t
+  ON h.date = t.date
+WHERE t.mois BETWEEN 3 AND 6
+  AND h.debit_m3s IS NOT NULL
+QUALIFY ROW_NUMBER() OVER (PARTITION BY h.station_id, t.annee ORDER BY h.debit_m3s DESC) = 1
+),
+jours AS (
+SELECT 
+	m.location_id, 
+	t.annee, 
+	t.jour_annee,
+	MIN(m.temp_moy) OVER (PARTITION BY m.location_id, t.annee ORDER BY m.date ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS temp_min_3j
+FROM `gmq230projetsession.riviere_st_francois.fait_meteo` m
+JOIN `gmq230projetsession.riviere_st_francois.dim_temps` t 
+ ON m.date = t.date
+WHERE t.mois >= 2
+),
+fonte AS (
+SELECT
+	location_id,
+	annee,
+	MIN(jour_annee) AS jour_fonte
+FROM jours WHERE temp_min_3j > 0 
+GROUP BY location_id, annee
+)
+SELECT 
+	p.station_id,
+	p.annee,
+	jour_fonte,
+	jour_pic,
+	debit_pic
+FROM pics p
+JOIN `gmq230projetsession.riviere_st_francois.dim_station` s ON s.station_id = p.station_id
+JOIN fonte f ON s.location_id_meteo = f.location_id AND p.annee = f.annee
+WHERE p.nb_jours >=30
+ORDER BY station_id, annee
+
+
+
+#R4 Q1 pour chaque episode de forte pluie, le délai jusqu'au pic de chaque station
+
+WITH episodes AS (
+SELECT 
+	m.location_id,
+	m.date as date_episode
+FROM `gmq230projetsession.riviere_st_francois.fait_meteo` m
+JOIN `gmq230projetsession.riviere_st_francois.dim_temps` t ON m.date = t.date
+WHERE m.pluie_mm >= 15 AND t.mois BETWEEN 5 AND 10
+),
+reponse AS (
+  SELECT
+    s.station_id,
+    e.date_episode,
+    h.date AS date_pic,
+    h.debit_m3s AS debit_pic,
+    DATE_DIFF(h.date, e.date_episode, DAY) AS delai
+  FROM episodes e
+  JOIN `gmq230projetsession.riviere_st_francois.dim_station` s
+    ON s.location_id_meteo = e.location_id
+  JOIN `gmq230projetsession.riviere_st_francois.fait_hydro` h
+    ON h.station_id = s.station_id
+   AND h.date BETWEEN e.date_episode AND DATE_ADD(e.date_episode, INTERVAL 10 DAY)
+  WHERE h.debit_m3s IS NOT NULL
+  QUALIFY ROW_NUMBER() OVER (PARTITION BY s.station_id, e.date_episode ORDER BY h.debit_m3s DESC) = 1
+)
+SELECT
+	r.station_id,
+	s.superficie_bv_km2,
+	COUNT(*) AS nb_episodes,
+	ROUND(AVG(r.delai), 1)  AS delai_moyen_jours,
+  	MIN(r.delai)            AS delai_min,
+  	MAX(r.delai)            AS delai_max
+FROM reponse r
+JOIN `gmq230projetsession.riviere_st_francois.dim_station` s
+  ON s.station_id = r.station_id
+GROUP BY r.station_id, s.superficie_bv_km2
+ORDER BY s.superficie_bv_km2;
